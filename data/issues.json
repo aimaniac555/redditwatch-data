@@ -1,6 +1,6 @@
 {
   "dataset": "issues",
-  "generatedAt": "2026-10-18T11:08:30.347Z",
+  "generatedAt": "2026-10-21T06:20:02.369Z",
   "license": "CC BY 4.0",
   "attribution": "Reddit Watch (redditwatch.org)",
   "count": 349,
@@ -56,7 +56,7 @@
         "ongoing-2024-2026"
       ],
       "shortDescription": "A leaked January 2026 Border Patrol intelligence bulletin showed Homeland Security field agents monitoring law-abiding Reddit users critical of immigration enforcement — profiling one user's protest call, and their posts about football, movies, and Stephen King novels.",
-      "fullDescription": "In February 2026 journalist Ken Klippenstein published a leaked January intelligence bulletin produced by the U.S. Border Patrol showing that 'homeland security field agents are scouring the social media site Reddit, monitoring the communications of law-abiding Americans critical of the agency.'\n\nThe bulletin's subject was a Reddit user posting as 'Budget-Chicken-2425' — in Klippenstein's words, 'not a narco-trafficker, gang member, or terrorist. Just someone concerned about federal overreach.' The user's offense was a post on r/RioGrandeValley titled 'Join me in protest against ICE,' a few sentences calling on 'neighbors, family and community' to protest at a Border Patrol station in Edinburg, Texas. The bulletin itself acknowledged the absence of any threat: 'At this time, there is no specific reporting of planned violence targeting DHS personnel or facilities linked to this protest call; however, any demonstration in proximity to USBP RGV facilities may present operational, safety, and reputational risks that warrant continued monitoring.'\n\nAnalysts did not stop at the protest call — they scoured the user's entire digital footprint, listing their participation in r/Texans (comparing the team to the Cleveland Browns), r/movies (discussing Almost Famous), r/stephenking (sharing book collections), and r/FuckImOld (reminiscing about 1970s television production logos). The surveillance was sanctioned under 'Force Protection' — a military term for safeguarding troops from enemy attack, repurposed, as Klippenstein put it, so that homeland security was treating a Reddit thread like a hostile environment. An accompanying officer-safety alert recommended 'that all agents wear their ballistic armor, utilize long arms, and if possible, work in groups.'\n\nInternational coverage followed, and the leak landed amid wider reporting on DHS demands to social media platforms over anti-ICE speech. Reddit's own transparency reporting corroborates the pressure from the same agency in the same period: the company disclosed receiving a DHS summons 'for immigration enforcement' targeting a Reddit account that had 'no related content or activity' — a summons DHS withdrew when Reddit asked for more information. The surveillance bulletin was the other half of the picture: monitoring that requires no summons, no probable cause, and no notice to the users being profiled.",
+      "fullDescription": "In February 2026 journalist Ken Klippenstein published a leaked January intelligence bulletin produced by the U.S. Border Patrol showing that 'homeland security field agents are scouring the social media site Reddit, monitoring the communications of law-abiding Americans critical of the agency.'\n\nThe bulletin's subject was a Reddit user posting as 'Budget-Chicken-2425' — in Klippenstein's words, 'not a narco-trafficker, gang member, or terrorist. Just someone concerned about federal overreach.' The user's offense was a post on r/RioGrandeValley titled 'Join me in protest against ICE,' a few sentences calling on 'neighbors, family and community' to protest at a Border Patrol station in Edinburg, Texas. The bulletin itself acknowledged the absence of any threat: 'At this time, there is no specific reporting of planned violence targeting DHS personnel or facilities linked to this protest call; however, any demonstration in proximity to USBP RGV facilities may present operational, safety, and reputational risks that warrant continued monitoring.'\n\nAnalysts did not stop at the protest call — they scoured the user's entire digital footprint, listing their participation in r/Texans (comparing the team to the Cleveland Browns), r/movies (discussing Almost Famous), r/stephenking (sharing book collections), and r/FuckImOld (reminiscing about 1970s television production logos). The surveillance was sanctioned under 'Force Protection' — a military term for safeguarding troops from enemy attack, repurposed, as Klippenstein put it, so that homeland security was treating a Reddit thread like a hostile environment. An accompanying officer-safety alert recommended 'that all agents wear their ballistic armor, utilize long arms, and if possible, work in groups.'\n\nInternational coverage followed, and the leak landed amid wider reporting on DHS demands to social media platforms over anti-ICE speech. Engadget (14 February 2026) and PC Gamer, both citing New York Times reporting, wrote that the Department of Homeland Security had sent administrative subpoenas to Google, Reddit, Discord and Meta seeking identifying information on accounts critical of ICE, and Engadget wrote that \"Google, Meta and Reddit have complied with some of the requests\"; the Times article itself was not reviewed for this entry. Reddit's own transparency reporting corroborates the pressure from the same agency in the same period: the company disclosed receiving a DHS summons 'for immigration enforcement' targeting a Reddit account that had 'no related content or activity' — a summons DHS withdrew when Reddit asked for more information. The surveillance bulletin was the other half of the picture: monitoring that requires no summons, no probable cause, and no notice to the users being profiled.",
       "impact": "The leak documented federal surveillance of ordinary, lawful Reddit speech — protest organizing and fandom posts alike — conducted without process and justified under a battlefield doctrine. For a platform whose users assume pseudonymous political speech is safe, it demonstrated that the threat model had changed: a user's whole posting history could be compiled into an intelligence product because they criticized a federal agency. Paired with the DOJ grand-jury subpoenas seeking to unmask anti-ICE Reddit accounts the same year, it placed Reddit at the center of the era's anonymous-speech fights.",
       "redditResponse": "The bulletin describes government monitoring of public posts, so Reddit was not a party to it and no company statement addressed the leak directly. Reddit's transparency reporting from the same period shows the company pushing back on adjacent process: it reported receiving a DHS immigration-enforcement summons for an account with 'no related content or activity,' asking the requester for more information, and seeing the summons withdrawn.",
       "arcs": [],
@@ -80,6 +80,18 @@
           "year": 2026
         },
         {
+          "label": "Engadget — 'Homeland Security has reportedly sent out hundreds of subpoenas to identify ICE critics online' (Feb. 14, 2026)",
+          "url": "https://www.engadget.com/big-tech/homeland-security-has-reportedly-sent-out-hundreds-of-subpoenas-to-identify-ice-critics-online-135245457.html",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "PC Gamer — 'US Department of Homeland Security has reportedly demanded personal information about ICE's critics from Discord, Reddit, Google, and Meta'",
+          "url": "https://www.pcgamer.com/software/platforms/us-department-of-homeland-security-has-reportedly-demanded-personal-information-about-ices-critics-from-discord-reddit-google-and-meta-and-at-least-3-of-those-platforms-have-complied/",
+          "type": "news",
+          "year": 2026
+        },
+        {
           "label": "Reddit Transparency Report, January–June 2025 (withdrawn DHS immigration-enforcement summons)",
           "url": "https://redditinc.com/policies/transparency-report-january-to-june-2025-reddit",
           "type": "official",
@@ -87,7 +99,7 @@
         }
       ],
       "url": "https://redditwatch.org/issues/border-patrol-reddit-surveillance-anti-ice-2026",
-      "updatedAt": "2026-08-04"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "chatgpt-reddit-citation-collapse-promptwatch-2026",
@@ -150,7 +162,7 @@
         "ongoing-2024-2026"
       ],
       "shortDescription": "On August 12, 2026, Reddit disclosed in a filing with the U.S. Securities and Exchange Commission that Chief Legal Officer and Corporate Secretary Benjamin Lee would step down effective September 14, 2026, with Paul Cappuccio named as his successor — a change atop the company's legal department that lands in the middle of Reddit's active litigation against AI firms over unauthorized scraping of its content.",
-      "fullDescription": "Reddit, Inc. disclosed the departure in a Form 8-K filed with the Securities and Exchange Commission under Item 5.02, which covers the departure and appointment of company officers. According to the filing, on August 12, 2026, Benjamin Lee notified Reddit of his intention to step down as the company's Chief Legal Officer and Corporate Secretary, effective September 14, 2026. The filing states that Lee will remain a Reddit employee through September 25, 2026 to assist with the transition of his responsibilities, and that 'in connection with Mr. Lee's resignation, Reddit expects to appoint Paul Cappuccio as Reddit's Chief Legal Officer and Corporate Secretary.' The filing describes Cappuccio as bringing 'deep leadership experience as a public company general counsel, executive, and board director,' without detailing his prior employers or providing further biographical background. The 8-K was signed by Reddit President and Chief Executive Officer Steven Huffman and contains no other substantive disclosure beyond the personnel change itself.\n\nLee had held Reddit's top legal post since March 2022, after joining the company in September 2019 as executive vice president and general counsel and being named corporate secretary later that same year. During his tenure, Reddit's legal department oversaw the company's March 2024 initial public offering and, subsequently, became the plaintiff in a wave of litigation asserting Reddit's control over how its user-generated content may be used to train generative-AI systems. That litigation includes a 2025 California lawsuit against Anthropic alleging unauthorized scraping of Reddit posts to train the Claude models, and a separate 2025 federal suit against Perplexity AI and the data-scraping intermediaries SerpApi, Oxylabs and AWMProxy, accusing them of circumventing Reddit's access controls to harvest and resell its content. Both matters remained active as of Lee's announced departure; the 8-K itself makes no reference to either case or to any change in the company's litigation posture, staffing of outside counsel, or settlement strategy.\n\nBecause the office of the Chief Legal Officer is the one that ordinarily oversees a public company's litigation strategy, Lee's departure a little over a year into the Anthropic and Perplexity/SerpApi cases raises an obvious continuity question for anyone tracking how Reddit manages its most consequential ongoing legal fights over the value and control of its data. The SEC filing does not answer that question, and this record does not speculate beyond what the filing discloses: it states only that Lee gave notice of his intent to resign, that he will assist with a transition through late September 2026, and that the company 'expects' — rather than confirms outright — to appoint Cappuccio in his place. The filing gives no reason for the departure beyond Lee's own notification, and does not indicate whether the change was a planned, negotiated transition or a departure prompted by other factors.",
+      "fullDescription": "Reddit, Inc. disclosed the departure in a Form 8-K filed with the Securities and Exchange Commission under Item 5.02, which covers the departure and appointment of company officers. According to the filing, on August 12, 2026, Benjamin Lee notified Reddit of his intention to step down as the company's Chief Legal Officer and Corporate Secretary, effective September 14, 2026. The filing states that Lee will remain a Reddit employee through September 25, 2026 to assist with the transition of his responsibilities, and that 'in connection with Mr. Lee's resignation, Reddit expects to appoint Paul Cappuccio as Reddit's Chief Legal Officer and Corporate Secretary.' The filing describes Cappuccio as bringing 'deep leadership experience as a public company general counsel, executive, and board director,' without detailing his prior employers or providing further biographical background. The 8-K was signed by Reddit President and Chief Executive Officer Steven Huffman and contains no other substantive disclosure beyond the personnel change itself. Bloomberg Law reported on August 18, 2026 that Lee was \"stepping down as Reddit's chief legal officer next month\" and that Cappuccio had been named his successor.\n\nLee had held Reddit's top legal post since March 2022, after joining the company in September 2019 as executive vice president and general counsel and being named corporate secretary later that same year. During his tenure, Reddit's legal department oversaw the company's March 2024 initial public offering and, subsequently, became the plaintiff in a wave of litigation asserting Reddit's control over how its user-generated content may be used to train generative-AI systems. That litigation includes a 2025 California lawsuit against Anthropic alleging unauthorized scraping of Reddit posts to train the Claude models, and a separate 2025 federal suit against Perplexity AI and the data-scraping intermediaries SerpApi, Oxylabs and AWMProxy, accusing them of circumventing Reddit's access controls to harvest and resell its content. Both matters remained active as of Lee's announced departure; the 8-K itself makes no reference to either case or to any change in the company's litigation posture, staffing of outside counsel, or settlement strategy.\n\nBecause the office of the Chief Legal Officer is the one that ordinarily oversees a public company's litigation strategy, Lee's departure a little over a year into the Anthropic and Perplexity/SerpApi cases raises an obvious continuity question for anyone tracking how Reddit manages its most consequential ongoing legal fights over the value and control of its data. The SEC filing does not answer that question, and this record does not speculate beyond what the filing discloses: it states only that Lee gave notice of his intent to resign, that he will assist with a transition through late September 2026, and that the company 'expects' — rather than confirms outright — to appoint Cappuccio in his place. The filing gives no reason for the departure beyond Lee's own notification, and does not indicate whether the change was a planned, negotiated transition or a departure prompted by other factors.",
       "impact": "The change replaces the general counsel who built and oversaw Reddit's litigation campaign against AI companies accused of scraping its content — including the pending Anthropic and Perplexity/SerpApi suits — with a successor whose specific plans for those cases have not been disclosed. Because the SEC filing discloses only the personnel change itself, with no accompanying statement on litigation strategy, the practical effect on those cases is, as of this filing, unknown and worth tracking as Cappuccio takes over the role.",
       "redditResponse": "Reddit's only public statement on the departure is the Form 8-K itself, which frames the change in standard executive-transition language: Lee 'notified' the company of his intent to step down, will assist with a transition through late September 2026, and Reddit 'expects to appoint' Cappuccio as his successor, citing Cappuccio's general-counsel, executive and board-director experience. The filing, signed by CEO Steven Huffman, does not elaborate on the reasons for the departure and does not comment on any pending litigation matters.",
       "arcs": [],
@@ -160,10 +172,16 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000107/rddt-20260812.htm",
           "type": "official",
           "year": 2026
+        },
+        {
+          "label": "Bloomberg Law (Brian Baxter) — report on Benjamin Lee's departure and Paul Cappuccio's appointment as Reddit chief legal officer (Aug. 18, 2026)",
+          "url": "https://news.bloomberglaw.com/in-house-counsel/reddit-facing-ai-threat-goes-big-to-replace-51-million-lawyer",
+          "type": "news",
+          "year": 2026
         }
       ],
       "url": "https://redditwatch.org/issues/reddit-clo-benjamin-lee-steps-down-cappuccio-named-2026",
-      "updatedAt": "2026-09-28"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-ai-spam-manipulate-ai-search-2025-2026",
@@ -215,6 +233,45 @@
       ],
       "url": "https://redditwatch.org/issues/reddit-ai-spam-manipulate-ai-search-2025-2026",
       "updatedAt": "2026-08-04"
+    },
+    {
+      "slug": "nintendo-v-williams-archbox-r-switchpirates-default-judgment-2026",
+      "title": "Court Enters $4.5 Million Default Judgment for Nintendo of America Against 'Archbox,' Reportedly a r/SwitchPirates Moderator",
+      "date": "September 23, 2026",
+      "year": 2026,
+      "startYear": null,
+      "endYear": null,
+      "categories": [
+        "defamation-legal",
+        "crime-illicit-markets"
+      ],
+      "shortDescription": "On September 23, 2026, a Washington district court entered a default judgment for Nintendo of America against James C. Williams, awarding $4,500,000 in statutory damages for copyright infringement. Press reports said Williams, who goes by Archbox online, was reportedly a moderator of r/SwitchPirates.",
+      "fullDescription": "On September 23, 2026, docket entry 29 in Nintendo of America's case against James C. Williams recorded an order stating: 'The Court GRANTS NOA's motion for default judgment and a permanent injunction ... Default judgment shall enter in favor of NOA and against Williams. Signed by Judge Lauren King.' Docket entry 30, dated the same day, recorded that 'default judgment is hereby ENTERED against Defendant James C. Williams' and that Nintendo of America 'is awarded: (1) $4,500,000 in statutory damages for copyright infringement pursuant to 17 U.S.C. § 504(c)(2),' followed by a second item providing for a permanent injunction. Entry 31, also dated September 23, was a 'REPORT on the filing or determination of an action' that was 'Mailed to the US Copyright Office.'\n\nAftermath reported on September 24 that Nintendo of America 'was awarded $4.5 million in damages in its lawsuit against a Reddit moderator who allegedly sold pirated Nintendo Switch games,' and that Nintendo sued James Williams, 'who goes by Archbox online,' on June 28, 2024 in a Washington district court. Aftermath wrote that the win was a default judgment, 'which means that Williams did not respond to the lawsuit in court.' The docket shows Nintendo of America filed its motion for default judgment on October 3, 2025, with two supporting declarations. Techloy's summary said 'this was not a trial' and that Williams 'never defended the lawsuit,' and Techloy reported that Nintendo alleged he 'operated and promoted websites that distributed extensive libraries of pirated Switch games.'\n\nOn the moderator description, Aftermath wrote that Williams 'was reportedly a moderator of the /r/SwitchPirates subreddit' and that, according to Nintendo, he was the 'operator, overseer, and driving force behind several Pirate Shops.' It added that the subreddit 'is still active, but Williams does not appear to be listed as a moderator.' The docket excerpts reviewed for this entry do not mention Reddit or r/SwitchPirates; the moderator description comes from press reports, and the allegations about the shops are Nintendo's. Aftermath also quoted the default judgment filing, as written by Washington court clerk Joshua C. Lewis and deputy clerk Natalie Wood: 'To effectuate this injunction, Williams shall immediately disable access to all online \"shops\" that he operates or otherwise controls which have offered to the public extensive libraries of pirated Nintendo Switch games for download.'\n\nAftermath, citing Game File's November 2024 reporting, wrote that 'Nintendo tracked Williams down via Reddit, then linked him to a Nintendo account that had filed for hardware repairs from Nintendo,' and that the company sent a repaired piece of hardware to Williams' address 'just days before the cease-and-desist that eventually led to the lawsuit.' The docket separately shows that Nintendo of America moved on November 22, 2024 for leave to take limited early discovery and that the court granted the motion on December 13, 2024, with the order signed by Judge Lauren King.",
+      "impact": "The judgment was entered by default: Aftermath wrote that Williams 'did not respond to the lawsuit in court,' and Techloy wrote that 'this was not a trial.' The docket excerpts reviewed contain no findings about Reddit or r/SwitchPirates. Aftermath wrote that the court 'will also force Williams to close the online shops in which he distributes pirated games.' This archive records the case because press reports described the defendant as reportedly a moderator of a subreddit, not because the court addressed that role.",
+      "redditResponse": null,
+      "arcs": [],
+      "sources": [
+        {
+          "label": "CourtListener — Nintendo of America v. Williams, W.D. Wash. docket entries 29-31 (default judgment and permanent injunction, 23 September 2026)",
+          "url": "https://www.courtlistener.com/docket/68901470/nintendo-of-america-inc-v-williams/",
+          "type": "court",
+          "year": 2026
+        },
+        {
+          "label": "Aftermath — Nicole Carpenter, 'Nintendo Wins $4.5M In Switch Pirate Lawsuit' (24 September 2026)",
+          "url": "https://aftermath.site/nintendo-switch-archbox-pirate-lawsuit/",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Techloy — Emmanuel Umahi, 'Nintendo Wins $4.5M in Archbox Lawsuit: What Happened' (25 September 2026)",
+          "url": "https://www.techloy.com/nintendo-archbox-lawsuit-4-5-million-judgment/",
+          "type": "news",
+          "year": 2026
+        }
+      ],
+      "url": "https://redditwatch.org/issues/nintendo-v-williams-archbox-r-switchpirates-default-judgment-2026",
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "royel-otis-maddell-reddit-unmasking-denied-2025",
@@ -699,6 +756,51 @@
       "updatedAt": "2026-08-30"
     },
     {
+      "slug": "philippines-cicc-24-hour-ultimatum-reddit-discord-2026",
+      "title": "Philippine CICC Gives Reddit and Discord 24 Hours to Designate Local Representatives; Reddit Agrees to Appoint One",
+      "date": "September 2026",
+      "year": 2026,
+      "startYear": null,
+      "endYear": null,
+      "categories": [
+        "defamation-legal",
+        "ongoing-2024-2026"
+      ],
+      "shortDescription": "The Philippines' Cybercrime Investigation and Coordinating Center gave Reddit and Discord 24 hours, in letters dated September 21, 2026, to designate a local representative or resident agent. BitPinas reported that Reddit agreed to appoint a Philippine-based representative and set up a 'Green Lane' for government complaints.",
+      "fullDescription": "The Cybercrime Investigation and Coordinating Center (CICC) of the Philippines sent separate letters dated September 21, 2026 to Reddit and Discord. GMA News reported on September 23 that the CICC 'has given Reddit and Discord 24 hours to establish offices or designate local representatives in the Philippines' and 'directed the platforms to designate a resident agent or local representative who can facilitate Philippine jurisdiction and improve coordination with authorities.' Newsbytes.ph wrote that the directive 'does not necessarily require Reddit and Discord to establish full physical offices within 24 hours, although the CICC's announcement described the order as a demand for the platforms to establish a Philippine presence.' Gadget Pilipinas, which credited ABS-CBN, reported that the letters were sent on Monday.\n\nGMA News tied the directive to concerns 'over the use of online platforms to allegedly spread violent extremist content and ideologies and to exploit minors, particularly after the Sept. 18 shooting at Banga National High School in South Cotabato,' and listed earlier school shootings in Tacloban City in June and at Ateneo de Zamboanga University on August 18. GMA also reported that the CICC ordered the platforms to submit 'written explanations of their existing arrangements and concrete plans to strengthen safety standards, rapid-response mechanisms, and age-verification or age-assurance measures.' CICC Executive Director Renato Paraiso said in a news release: 'We are not asking platforms to police the internet for the government but to be reachable, accountable, and responsive when activities on their platforms put Filipino children and communities at risk.' GMA reported that failure to comply 'could prompt the CICC, in coordination with appropriate authorities, to seek restrictions on the platforms' operations or access in the Philippines'; Newsbytes.ph described the possible action as including 'restrictions on their operations or the blocking of user access in the country.'\n\nGadget Pilipinas wrote that the 24-hour deadline 'is meant to compel compliance, not necessarily trigger an immediate shutdown.' BitPinas reported that Reddit 'has agreed to key compliance measures demanded by the government, including setting up a dedicated \"Green Lane\" mechanism for rapid government complaints and appointing a Philippine-based representative to interface directly with local law enforcement.' BitPinas said the agreement followed a meeting between Reddit executives, the Department of Information and Communications Technology (DICT), the CICC and the civil society group Digital Pinoys, and its headline said Reddit 'Won't Be Blocked in the Philippines After Agreeing to Government's Rapid Response Demands.' Ronald Gustilo, National Campaigner for Digital Pinoys, was quoted as saying: 'This is an important step, but it should be the beginning of sustained cooperation.' None of the sources reviewed for this entry names the representative Reddit agreed to appoint.\n\nOf Discord, BitPinas wrote that it 'was issued the same 24-hour deadline alongside Reddit' and that 'Regulatory actions remain pending as state officials press for similar local representation and safety compliance.' BitPinas also reported that on September 22 the National Privacy Commission 'issued formal Show Cause Orders to Meta, Roblox, Reddit, and Discord over non-compliance with registration rules under the Data Privacy Act of 2012.' This entry does not cover Discord's outcome.",
+      "impact": "GMA News and Newsbytes.ph reported that non-compliance could lead the CICC to seek restrictions on Reddit's operations or access in the Philippines. BitPinas reported that Reddit, by agreeing to appoint a Philippine-based representative and set up a 'Green Lane' for rapid government complaints, avoided 'an immediate access ban,' and described the arrangement as 'a direct line of accountability between the platform and local authorities.' BitPinas also reported that Gustilo added that improved platform accountability and digital rights can coexist if mechanisms remain 'transparent, lawful, and bounded by proper safeguards.'",
+      "redditResponse": "BitPinas reported that Reddit agreed to appoint a Philippine-based representative 'to interface directly with local law enforcement' and to set up a 'Green Lane' mechanism for rapid government complaints. A statement from Reddit itself was not quoted in the sources reviewed for this entry.",
+      "arcs": [],
+      "sources": [
+        {
+          "label": "GMA News — 'CICC gives Reddit, Discord 24 hours to establish PH offices' (23 September 2026)",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1003350/cicc-gives-reddit-discord-24-hours-to-establish-ph-offices/story/",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "BitPinas — 'Reddit Won't Be Blocked in the Philippines After Agreeing to Government's Rapid Response Demands'",
+          "url": "https://bitpinas.com/fintech/reddit-ph-govt-agreement/",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Newsbytes.PH — 'CICC sets 24-hour deadline for Reddit, Discord to appoint PH reps' (22 September 2026)",
+          "url": "https://newsbytes.ph/2026/09/22/cicc-sets-24-hour-deadline-for-reddit-discord-to-appoint-ph-reps/",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Gadget Pilipinas — 'CICC Orders Reddit, Discord to Set Up Local Office in PH with a 24-Hour Deadline'",
+          "url": "https://www.gadgetpilipinas.net/cicc-reddit-discord-local-office/",
+          "type": "news",
+          "year": 2026
+        }
+      ],
+      "url": "https://redditwatch.org/issues/philippines-cicc-24-hour-ultimatum-reddit-discord-2026",
+      "updatedAt": "2026-10-20"
+    },
+    {
       "slug": "rddt-stock-plunge-sp500-exclusion-2026",
       "title": "RDDT plunges after-hours on S&P 500 exclusion",
       "date": "2026",
@@ -750,6 +852,57 @@
       ],
       "url": "https://redditwatch.org/issues/rddt-stock-plunge-sp500-exclusion-2026",
       "updatedAt": "2026-08-30"
+    },
+    {
+      "slug": "reddit-rss-shutdown-public-api-closure-2026",
+      "title": "Reddit Announces the End of RSS Feeds (November 13, 2026) and of Public Data API Access (March 2027)",
+      "date": "September 30, 2026",
+      "year": 2026,
+      "startYear": null,
+      "endYear": null,
+      "categories": [
+        "policy-revolts",
+        "ongoing-2024-2026"
+      ],
+      "shortDescription": "On September 30, 2026, Reddit said in r/modnews that it would stop supporting RSS feeds on November 13, 2026, citing large-scale scraping and automated abuse. Reddit's October 2026 Mod Monthly newsletter listed dates for moving public Data API apps to the Developer Platform, with remaining public API access ending in March 2027.",
+      "fullDescription": "On September 30, 2026, Reddit published a post in r/modnews titled 'Continuing our infrastructure updates: What's changing in the coming months,' submitted by the account u/judy-funnie. The post said: 'Because RSS is now a common surface for large-scale scraping and automated abuse, we'll stop supporting RSS feeds on November 13, 2026 while preserving moderation workflows that depend on it through supported alternatives.' For common moderator alerts, Reddit recommended 'Devvit apps like Discord Relay' and told mod teams that relied on RSS to 'review your setup and migrate workflows' before November 13. It also said: 'If you use RSS for feeds outside of a community you moderate, there is no replacement.'\n\nThe same post covered other changes. Reddit said it was moving 'public data API apps and bots to the Developer Platform,' that 'Over 14,000 apps and bots have registered,' and that developers should register 'before January 12, 2027 to avoid disruption.' It said it was working 'directly with developers to support migrations and close remaining capability gaps.' The post also announced changes to automod access for new communities and to Old Reddit access, which this entry does not cover.\n\nReddit's October 2026 Mod Monthly newsletter, posted to r/modnews by u/mod_lab, repeated that 'public Data API apps and bots are moving to our Developer Platform as part of efforts to reduce scraping and automated abuse' and gave a timeline: 'October 31, 2026: New requests for public API access will no longer be accepted'; 'January 12, 2027: API access removal begins for apps and users that haven't registered or responded to Reddit's outreach'; and 'March 2027: Remaining public API access ends.' The newsletter restated that 'Reddit will stop supporting RSS feeds on November 13, 2026.'\n\nOutside coverage described the same dates. heise reported that Reddit 'will discontinue its RSS feeds on November 13, 2026' and that 'the public programming interface (API) is also to be shut down by March 2027,' adding that parts of the announcement 'were made rather incidentally when presenting updates for moderators and developers.' heise also reported that AI providers that had accessed Reddit content through the API 'will require a commercial contract with Reddit in the future.' Medianama reported that the changes were announced in posts on r/modnews and r/redditdev. Reddit's r/redditdev post 'Moving Data API Apps to the Developer Platform: migration dates and next steps,' submitted by u/boat-botany on September 30, 2026, described a '$1M App Migration Program' offering '$1,000 payments for eligible apps that successfully migrate,' listed November 30, 2026 as when 'Registration closes for the migration bounty program,' and told developers to apply through the app registration form 'by November 30, 2026, to be considered for the migration bounty program.' Medianama corroborated both details, reporting that a '$1 million App Migration Program pays $1,000 to each eligible app that migrates' and giving November 30, 2026 as the date registration closes for Reddit's migration funding. Medianama also noted: 'Neither post mentions research.'\n\nBoth outlets placed the change in the history of Reddit's data access. heise wrote that 'as early as 2023, Reddit made it more difficult for third-party apps to access by introducing fees for the API aimed at high-volume users,' after which 'popular clients such as Apollo were subsequently discontinued.' Medianama's timeline lists 'June 2023: Moderators took subreddits private to protest Reddit's paid API pricing,' Reddit's June 2025 suit against Anthropic, and its October 2025 suit against Perplexity AI and other data scraping companies. This archive covers the 2023 API pricing protest and Reddit's 2025 Responsible Builder Policy in separate entries.",
+      "impact": "Reddit said RSS users outside communities they moderate would have no replacement, and heise reported that people who read Reddit through a feed reader 'will not receive a replacement.' Moderators who used RSS for alerts were pointed to the Discord Relay app. For developers, Reddit's dates were October 31, 2026 (no new requests for public API access), January 12, 2027 (removal begins for apps and users that had not registered or responded) and March 2027 (remaining public API access ends). heise reported that 'social listening tools, research tools, and AI assistants that use Reddit content to answer questions are affected by the end of the public API.'",
+      "redditResponse": "Reddit gave scraping and abuse as the reason: it said RSS 'is now a common surface for large-scale scraping and automated abuse' and described the API move as 'part of efforts to reduce scraping and automated abuse.' It said it would preserve 'moderation workflows that depend on it through supported alternatives,' that its 'job is to support you through these changes and make sure your moderation needs inform the work,' and that it was 'grateful to everyone who used it to stay connected to Reddit.'",
+      "arcs": [],
+      "sources": [
+        {
+          "label": "Reddit (u/judy-funnie) — r/modnews, 'Continuing our infrastructure updates: What's changing in the coming months' (30 September 2026)",
+          "url": "https://www.reddit.com/r/modnews/comments/1wubgvt/continuing_our_infrastructure_updates_whats/",
+          "type": "official",
+          "year": 2026
+        },
+        {
+          "label": "Reddit (u/mod_lab) — r/modnews, 'Mod Monthly: Your October 2026 newsletter is here'",
+          "url": "https://www.reddit.com/r/modnews/comments/1x6rjnd/mod_monthly_your_october_2026_newsletter_is_here/",
+          "type": "official",
+          "year": 2026
+        },
+        {
+          "label": "Reddit (u/boat-botany) — r/redditdev, 'Moving Data API Apps to the Developer Platform: migration dates and next steps' (30 September 2026)",
+          "url": "https://www.reddit.com/r/redditdev/comments/1wubcvf/moving_data_api_apps_to_the_developer_platform/",
+          "type": "official",
+          "year": 2026
+        },
+        {
+          "label": "heise online — 'Reddit to shut down RSS feeds and public API'",
+          "url": "https://www.heise.de/en/news/Reddit-to-shut-down-RSS-feeds-and-public-API-11473400.html",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "MediaNama — 'Reddit to shut RSS feeds, close public API as bots scrape its data'",
+          "url": "https://www.medianama.com/2026/10/223-reddit-rss-feeds-public-api-bots/",
+          "type": "news",
+          "year": 2026
+        }
+      ],
+      "url": "https://redditwatch.org/issues/reddit-rss-shutdown-public-api-closure-2026",
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-rules-hub-llm-moderation-2026",
@@ -1801,7 +1954,7 @@
         "real-world-harm"
       ],
       "shortDescription": "The U.S. House Oversight Committee invited Reddit's CEO, alongside the leaders of Discord, Twitch and Valve, to testify on the radicalization of online-forum users following the killing of Charlie Kirk; the voluntary appearance shifted to transcribed interviews amid a government shutdown.",
-      "fullDescription": "In September 2025, the U.S. House Committee on Oversight and Government Reform, chaired by James Comer, turned its attention to the role of online forums in radicalizing users. On 17-18 September 2025, the committee invited Reddit CEO Steve Huffman — together with the chief executives of Discord, Twitch, and Valve (operator of the Steam platform) — to testify at a hearing scheduled for 8 October 2025 on the radicalization of online-forum users.\n\nThe inquiry was prompted in part by the assassination of conservative activist Charlie Kirk, which intensified scrutiny of how online communities can incubate extremism and violence. By grouping Reddit with Discord, Twitch, and Steam, the committee signaled a focus on community-and-forum platforms specifically — services built around persistent user communities rather than broadcast feeds — and on how their design and moderation choices may contribute to radicalization.\n\nThe request to Reddit was a voluntary invitation rather than a compulsory subpoena, distinguishing it from the House Judiciary Committee's document demands. It nonetheless represented direct congressional attention to Reddit's role in hosting communities that critics associate with extremist content, and it placed Huffman among a small group of executives asked to answer for their platforms' handling of dangerous speech.\n\nThe planned October hearing was disrupted by a government shutdown, which led the committee to shift from a public hearing to transcribed interviews with the companies. That change altered the format of the engagement but not its substance: Reddit and the other platforms remained subjects of the committee's examination of online radicalization. Such transcribed interviews are a common oversight tool, allowing lawmakers to question witnesses on the record outside a televised hearing.\n\nThis entry documents a congressional oversight action involving Reddit that centers on real-world harm — the link between online communities and offline violence — rather than on data, defamation, or user identity. It is not litigation, and as a voluntary process its concrete outcomes for Reddit were limited and evolving, but it reflects the kind of high-level governmental scrutiny Reddit attracts when its communities are implicated in debates over extremism. The committee's framing connected platform design directly to questions of public safety.",
+      "fullDescription": "In September 2025, the U.S. House Committee on Oversight and Government Reform, chaired by James Comer, turned its attention to the role of online forums in radicalizing users. On 17-18 September 2025, the committee invited Reddit CEO Steve Huffman — together with the chief executives of Discord, Twitch, and Valve (operator of the Steam platform) — to testify at a hearing scheduled for 8 October 2025 on the radicalization of online-forum users. Courthouse News reported on 21 October 2025 that the hearing had been \"postponed indefinitely\" because of the government shutdown. On 27 October 2025 the committee announced transcribed interviews with the companies' general counsels instead, listing Reddit's for 18 November 2025. Whether Reddit's interview took place, and who appeared, was not reported in the sources reviewed.\n\nThe inquiry was prompted in part by the assassination of conservative activist Charlie Kirk, which intensified scrutiny of how online communities can incubate extremism and violence. By grouping Reddit with Discord, Twitch, and Steam, the committee signaled a focus on community-and-forum platforms specifically — services built around persistent user communities rather than broadcast feeds — and on how their design and moderation choices may contribute to radicalization.\n\nThe request to Reddit was a voluntary invitation rather than a compulsory subpoena, distinguishing it from the House Judiciary Committee's document demands. It nonetheless represented direct congressional attention to Reddit's role in hosting communities that critics associate with extremist content, and it placed Huffman among a small group of executives asked to answer for their platforms' handling of dangerous speech.\n\nThe planned October hearing was disrupted by a government shutdown, which led the committee to shift from a public hearing to transcribed interviews with the companies. That change altered the format of the engagement but not its substance: Reddit and the other platforms remained subjects of the committee's examination of online radicalization. Such transcribed interviews are a common oversight tool, allowing lawmakers to question witnesses on the record outside a televised hearing.\n\nThis entry documents a congressional oversight action involving Reddit that centers on real-world harm — the link between online communities and offline violence — rather than on data, defamation, or user identity. It is not litigation, and as a voluntary process its concrete outcomes for Reddit were limited and evolving, but it reflects the kind of high-level governmental scrutiny Reddit attracts when its communities are implicated in debates over extremism. The committee's framing connected platform design directly to questions of public safety.",
       "impact": "The testimony demand placed Reddit's CEO among a small group of forum-platform executives asked to answer to Congress for online radicalization after a high-profile killing, signaling intensified scrutiny of community-based platforms specifically. It illustrated how Reddit's communities draw governmental attention when linked to offline violence, even absent any lawsuit or formal enforcement.",
       "redditResponse": "Reddit's CEO received a voluntary invitation to testify; after a government shutdown disrupted the planned hearing, the engagement shifted to transcribed interviews. Reddit's specific testimony was not detailed in the available record, and the matter remained an oversight process rather than an enforcement action.",
       "arcs": [],
@@ -1831,10 +1984,22 @@
           "url": "https://www.polygon.com/steam-discord-twitch-reddit-congress-politics/",
           "type": "news",
           "year": 2025
+        },
+        {
+          "label": "Courthouse News — 'Twitch, Discord probe powers through as tech CEOs open to testifying' (Oct. 21, 2025)",
+          "url": "https://www.courthousenews.com/twitch-discord-probe-powers-through-as-tech-ceos-open-to-testifying/",
+          "type": "news",
+          "year": 2025
+        },
+        {
+          "label": "U.S. House Committee on Oversight and Government Reform — 'Chairman Comer Announces Transcribed Interviews with Discord, Reddit, Steam, and Twitch to Examine Online Radicalization' (Oct. 27, 2025)",
+          "url": "https://oversight.house.gov/release/chairman-comer-announces-transcribed-interviews-with-discord-reddit-steam-and-twitch-to-examine-online-radicalization",
+          "type": "official",
+          "year": 2025
         }
       ],
       "url": "https://redditwatch.org/issues/house-oversight-radicalization-testimony-demand-reddit-2025",
-      "updatedAt": "2026-08-30"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "in-re-reddit-frontier-subpoena-ninth-circuit-appeal-mooted",
@@ -2210,7 +2375,7 @@
         "ongoing-2024-2026"
       ],
       "shortDescription": "Reddit's 'Responsible Builder Policy' requires anyone accessing Reddit's Data API — developers, researchers, or automated apps — to get explicit prior approval before doing so. The Internet Archive has captured the policy under its current article ID since at least November 14, 2025, and it explicitly bars using API data to train machine-learning or AI models without written approval, with revoked tokens and suspended accounts as enforcement tools.",
-      "fullDescription": "Reddit's help center hosts a policy titled the 'Responsible Builder Policy,' governing 'Developer Platform & Data API Usage.' The Internet Archive's Wayback Machine has a capture of the article under its current numeric ID dated November 14, 2025, indicating the policy existed under this title by that date; Reddit's own page footer marks its most recent update as June 5, 2026, the version examined for this record. The policy states it sets out 'our expectations for how and what you can do with Reddit's data which includes public content and platform metadata,' and specifies that it 'applies to everyone — whether you're a developer, moderator, researcher, or an app.'\n\nThe policy's central requirement is prior approval: in its own words, 'you must request access and get explicit approval before accessing any Reddit data through our API, and you must agree to comply with all applicable terms.' It also imposes a transparency rule barring anyone from misrepresenting or masking how or why they access Reddit data, including by registering multiple accounts to work around request limits, and a usage-limits rule barring circumvention of API call limits or 'excessive usage that disrupts' Reddit's APIs. A dedicated section on 'Apps and Automated Activity' — covering 'bots, AI agents, or non-human operated accounts' — requires such apps to register for a developer profile and carry a visible 'App' label, to have a clearly specified purpose and scope of access, to obtain a user's explicit consent before engaging in private communications, and to avoid mixed-use accounts. A separate carve-out limits moderator-built tools solely to performing moderation actions, routed through Reddit's Devvit app-review process.\n\nA section titled 'No Unapproved Commercialization or AI Training' states that builders 'must not sell, license, share, or otherwise commercialize Reddit data without express written approval,' and specifies that this prohibition 'extends to commercial and non-commercial mining, scraping, or using data for purposes like ads targeting or to train machine learning or AI models.' The policy separately bars attempts to 're-identify, de-anonymize, or reverse engineer data about Redditors including by matching data with off-platform identifiers,' and states enforcement actions can include 'revoking your access tokens,' 'suspending your app or account,' and 'suspending associated accounts, bots, domains, or subreddits.'\n\nThe policy sits alongside two other 2026 moves, each independently documented elsewhere in this archive, that tightened Reddit's posture toward automated and third-party access to its content: the March 2026 rollout of bot-detection and human-verification checks for suspected automated accounts, and the June 2026 requirement that even the legacy old.reddit.com interface be accessed while logged in, which Reddit likewise justified on anti-scraping grounds. Read together, the three changes trace a company moving, over roughly a year, from a comparatively open data-access model toward one in which nearly every form of automated or bulk access to Reddit's content requires the company's explicit, revocable, prior approval.",
+      "fullDescription": "Reddit's help center hosts a policy titled the 'Responsible Builder Policy,' governing 'Developer Platform & Data API Usage.' The Internet Archive's Wayback Machine has a capture of the article under its current numeric ID dated November 14, 2025, indicating the policy existed under this title by that date; Reddit's own page footer marks its most recent update as June 5, 2026, the version examined for this record. The policy states it sets out 'our expectations for how and what you can do with Reddit's data which includes public content and platform metadata,' and specifies that it 'applies to everyone — whether you're a developer, moderator, researcher, or an app.'\n\nThe policy's central requirement is prior approval: in its own words, 'you must request access and get explicit approval before accessing any Reddit data through our API, and you must agree to comply with all applicable terms.' It also imposes a transparency rule barring anyone from misrepresenting or masking how or why they access Reddit data, including by registering multiple accounts to work around request limits, and a usage-limits rule barring circumvention of API call limits or 'excessive usage that disrupts' Reddit's APIs. A dedicated section on 'Apps and Automated Activity' — covering 'bots, AI agents, or non-human operated accounts' — requires such apps to register for a developer profile and carry a visible 'App' label, to have a clearly specified purpose and scope of access, to obtain a user's explicit consent before engaging in private communications, and to avoid mixed-use accounts. A separate carve-out limits moderator-built tools solely to performing moderation actions, routed through Reddit's Devvit app-review process.\n\nA section titled 'No Unapproved Commercialization or AI Training' states that builders 'must not sell, license, share, or otherwise commercialize Reddit data without express written approval,' and specifies that this prohibition 'extends to commercial and non-commercial mining, scraping, or using data for purposes like ads targeting or to train machine learning or AI models.' The policy separately bars attempts to 're-identify, de-anonymize, or reverse engineer data about Redditors including by matching data with off-platform identifiers,' and states enforcement actions can include 'revoking your access tokens,' 'suspending your app or account,' and 'suspending associated accounts, bots, domains, or subreddits.' PPC Land, reporting on Reddit's September 30, 2026 announcement that public Data API access would close in March 2027, wrote that apps \"must register and comply with Reddit's Developer Terms, Data API Terms and Responsible Builder Policy.\"\n\nThe policy sits alongside two other 2026 moves, each independently documented elsewhere in this archive, that tightened Reddit's posture toward automated and third-party access to its content: the March 2026 rollout of bot-detection and human-verification checks for suspected automated accounts, and the June 2026 requirement that even the legacy old.reddit.com interface be accessed while logged in, which Reddit likewise justified on anti-scraping grounds. Read together, the three changes trace a company moving, over roughly a year, from a comparatively open data-access model toward one in which nearly every form of automated or bulk access to Reddit's content requires the company's explicit, revocable, prior approval.",
       "impact": "By replacing what had been a more permissive, self-service style of API access with a regime that requires explicit prior written approval for essentially any use of Reddit's Data API, and by expressly foreclosing unapproved AI-training use of that data, the policy positions Reddit to control the terms on which third parties — including AI developers, independent researchers, and hobbyist app-builders — can extract or build on its platform's data. Combined with 2026's human-verification and old.reddit login requirements, it marks a broader, sustained shift toward gated, revocable access to Reddit's content and infrastructure, arriving in the same period Reddit was separately suing AI companies over unlicensed scraping of that same content.",
       "redditResponse": "Reddit states the policy exists, together with its related Public Content Policy, 'to foster a trusted and safe ecosystem for all users and developers.' The company has not published a separate press statement specific to the policy; its own help-center article — last updated June 5, 2026, per the page's own footer — is the primary public description of what the policy requires, who it applies to, and how Reddit says it will enforce violations.",
       "arcs": [],
@@ -2227,10 +2392,16 @@
           "url": "https://web.archive.org/web/20251114013317/https://support.reddithelp.com/hc/en-us/articles/42728983564564",
           "type": "official",
           "year": 2025
+        },
+        {
+          "label": "PPC Land — 'Reddit to halt public Data API access in March 2027 as 14,000 apps register'",
+          "url": "https://ppc.land/reddit-to-halt-public-data-api-access-in-march-2027-as-14-000-apps-register/",
+          "type": "news",
+          "year": 2026
         }
       ],
       "url": "https://redditwatch.org/issues/reddit-responsible-builder-policy-api-lockdown-2025",
-      "updatedAt": "2026-09-28"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-mods-unmasking-ethan-klein-2025",
@@ -2328,16 +2499,16 @@
     {
       "slug": "reddit-v-anthropic-scraping-lawsuit-2025",
       "title": "Reddit Sues Anthropic Over Alleged Unauthorized AI Training Scraping",
-      "date": "June 2025",
+      "date": "June 2025 – present",
       "year": 2025,
-      "startYear": null,
-      "endYear": 2025,
+      "startYear": 2025,
+      "endYear": 2026,
       "categories": [
         "ongoing-2024-2026",
         "defamation-legal"
       ],
       "shortDescription": "Reddit sued Anthropic in California state court, alleging the AI company scraped Reddit content without a license to train its Claude models despite publicly claiming it had blocked its bots, with crawlers said to have accessed Reddit more than 100,000 times.",
-      "fullDescription": "On June 4, 2025, Reddit filed suit against Anthropic in California Superior Court in San Francisco, where both companies are based. Notably, the complaint was grounded in contract and state-law business and privacy theories rather than copyright, bringing causes of action for breach of contract, unjust enrichment, trespass to chattels, tortious interference, and unfair competition under California's Unfair Competition Law. Reddit said the aim of the suit was to seek damages and compel Anthropic to abide by its contractual and legal obligations, and it asked for a jury trial.\n\nThe complaint was unusually combative, opening by calling Anthropic a \"late-blooming\" AI company that \"bills itself as the white knight of the AI industry\" and adding, \"It is anything but.\" It alleged that Anthropic \"does not care about Reddit's rules or users\" and believed it was \"entitled to take whatever content it wants.\" Reddit alleged that Anthropic used automated bots, including ClaudeBot, to train Claude on Reddit posts and comments without a license and without user consent, and it quoted Claude itself admitting it was \"trained on at least some Reddit data\" while unable to say whether deleted content had been removed. The filing also cited a 2021 paper co-authored by Anthropic chief executive Dario Amodei in which company researchers identified the subreddits containing the highest quality AI training data, such as forums on gardening, history, relationship advice and shower thoughts.\n\nA central factual allegation was that Anthropic publicly assured in July 2024 that it had blocked its bots from crawling Reddit, yet its bots accessed or attempted to access the platform more than 100,000 times afterward. \"Anthropic refuses to respect Reddit's guardrails and enter into a license agreement,\" the complaint said, contrasting it with Google and OpenAI, which pay to train on the public commentary of Reddit's more than 100 million daily users under licensing terms Reddit says include user-privacy protections.\n\nAnthropic rejected the claims outright: \"We disagree with Reddit's claims and will defend ourselves vigorously,\" a spokesperson said. The company, formed by former OpenAI executives in 2021 and whose backers include Amazon and Google parent Alphabet, had told the U.S. Copyright Office in 2023 that the way Claude was trained \"qualifies as a quintessentially lawful use of materials,\" and it was already defending a suit by major music publishers over song lyrics. It had been valued at $61.5 billion in a March 2025 funding round.\n\nReddit, which held its IPO in 2024 and carried a market capitalization of about $22 billion, saw its shares close up more than 6% on the day of the filing; OpenAI chief executive Sam Altman, whose company is a licensed partner, is a former Reddit board member and one of its biggest shareholders.",
+      "fullDescription": "On June 4, 2025, Reddit, Inc. filed suit against Anthropic, PBC in California Superior Court in San Francisco (Case No. CGC-25-625892), where both companies are based. Notably, the complaint was grounded in contract and state-law business and privacy theories rather than copyright, bringing causes of action for breach of contract, unjust enrichment, trespass to chattels, tortious interference, and unfair competition under California's Unfair Competition Law (Cal. Bus. & Prof. Code section 17200). Reddit said the aim of the suit was to seek damages and compel Anthropic to abide by its contractual and legal obligations, and it asked for a jury trial.\n\nThe complaint was unusually combative, opening by calling Anthropic a \"late-blooming\" AI company that \"bills itself as the white knight of the AI industry\" and adding, \"It is anything but.\" It alleged that Anthropic \"does not care about Reddit's rules or users\" and believed it was \"entitled to take whatever content it wants.\" Reddit alleged that Anthropic used automated bots, including ClaudeBot, to train Claude on Reddit posts and comments without a license and without user consent, in violation of Reddit's user agreement, and it quoted Claude itself admitting it was \"trained on at least some Reddit data\" while unable to say whether deleted content had been removed. The filing also cited a 2021 paper co-authored by Anthropic chief executive Dario Amodei in which company researchers identified the subreddits containing the highest quality AI training data, such as forums on gardening, history, relationship advice and shower thoughts.\n\nA central factual allegation was that Anthropic publicly assured in July 2024 that it had blocked its bots from crawling Reddit, yet its bots accessed or attempted to access the platform more than 100,000 times afterward, and that this activity disregarded Reddit's robots.txt and access restrictions. \"Anthropic refuses to respect Reddit's guardrails and enter into a license agreement,\" the complaint said, contrasting it with Google and OpenAI, which pay to train on the public commentary of Reddit's more than 100 million daily users under licensing terms Reddit says include user-privacy protections.\n\nAnthropic rejected the claims outright: \"We disagree with Reddit's claims and will defend ourselves vigorously,\" a spokesperson said. The company, formed by former OpenAI executives in 2021 and whose backers include Amazon and Google parent Alphabet, had told the U.S. Copyright Office in 2023 that the way Claude was trained \"qualifies as a quintessentially lawful use of materials,\" and it was already defending a suit by major music publishers over song lyrics. It had been valued at $61.5 billion in a March 2025 funding round.\n\nReddit, which held its IPO in 2024 and carried a market capitalization of about $22 billion, saw its shares close up more than 6% on the day of the filing; OpenAI chief executive Sam Altman, whose company is a licensed partner, is a former Reddit board member and one of its biggest shareholders.\n\nAnthropic removed the case to the U.S. District Court for the Northern District of California (Case No. 3:25-cv-05643), where it was assigned to Judge Trina Thompson. A key threshold dispute was whether Reddit's state-law claims were preempted by federal copyright law — which would keep the case in federal court — or whether they were genuinely distinct contract and tort claims that belonged in state court. The court signed its order on 28 March 2026, entered on the docket on 30 March 2026, holding that the claims were not preempted by the Copyright Act and remanding the case back to San Francisco Superior Court. The remand decision was a procedural ruling about the proper forum, not a determination of liability, and Reddit's allegations about the scale and nature of the scraping remained allegations.\n\nFollowing the remand, Anthropic filed a demurrer in the state-court case arguing that Reddit's claims were nonetheless preempted by federal copyright law. Per MLex's Amy Miller (13 August 2026), Anthropic told the court the dispute was 'really a copyright fight in disguise' that should be preempted, while Reddit countered that Anthropic had violated 'the platform's privacy policies and other obligations governing how user data could be used.' The demurrer was argued on 12 August 2026. Per Bloomberg Law's Annelise Levy, the judge hearing the arguments 'repeatedly expressed doubt about Anthropic's arguments against Reddit's privacy claims,' though MLex reported that the judge 'gave no indication how he would rule.' In mid-September 2026 (reports date the order between September 17 and 19), San Francisco Superior Court Judge Harold Kahn ruled on the demurrer. Mashable reported that the order was dated September 17 and filed the following day, and the National Law Review referred to a September 19, 2026 ruling. According to Mashable, Judge Kahn overruled Anthropic's demurrer as to Reddit's breach of contract, interference with contract and unfair-competition claims, which were allowed to move forward, while the unjust enrichment and trespass to chattels claims were dismissed with a chance for Reddit to refile. Mealey's, in a report dated October 6, 2026, likewise said that three claims, including the unfair-competition claim, survived and that the judge allowed Reddit to amend its complaint to cure defects in the unjust enrichment and trespass to chattels claims. The ruling addressed whether the pleadings stated claims, not whether Anthropic was liable: the case remained pending, and Reddit's allegations about the scale and nature of the scraping, like Anthropic's denial of them, remained untested.",
       "impact": "The lawsuit emerged as a key test of whether platforms can use contract and state unfair-competition law rather than copyright to control AI training data, potentially making paid licensing a gatekeeping requirement for using user-generated content.",
       "redditResponse": "Reddit's chief legal officer Ben Lee said \"AI companies should not be allowed to scrape information and content from people without clear limitations on how they can use that data,\" and that Reddit's licensing agreements \"enable us to enforce meaningful protections for our users, including the right to delete your content, user privacy protections, and preventing users from being spammed using this content.\" The complaint named OpenAI and Google as licensed partners that respect Reddit's rules and said Reddit has \"never allowed its platform\" to be \"appropriated by commercial actors seeking to create billion-dollar enterprises and offering nothing in return to Reddit and its users.\"",
       "arcs": [
@@ -2361,10 +2532,60 @@
           "url": "https://www.inc.com/reuters/reddit-sues-ai-startup-anthropic-for-allegedly-using-data-without-permission/91198836",
           "type": "news",
           "year": 2025
+        },
+        {
+          "label": "CourtListener — Reddit, Inc. v. Anthropic, PBC (docket 3:25-cv-05643)",
+          "url": "https://www.courtlistener.com/docket/70704683/reddit-inc-v-anthropic-pbc/",
+          "type": "court",
+          "year": 2025,
+          "archiveUrl": "https://web.archive.org/web/20251021100901/https://www.courtlistener.com/docket/70704683/reddit-inc-v-anthropic-pbc/"
+        },
+        {
+          "label": "TechCrunch — 'Reddit sues Anthropic for allegedly not paying for training data'",
+          "url": "https://techcrunch.com/2025/06/04/reddit-sues-anthropic-for-allegedly-not-paying-for-training-data/",
+          "type": "news",
+          "year": 2025,
+          "archiveUrl": "https://web.archive.org/web/20260215032713/https://techcrunch.com/2025/06/04/reddit-sues-anthropic-for-allegedly-not-paying-for-training-data/"
+        },
+        {
+          "label": "Crowell & Moring — 'Court Holds State Tort and Contract Claims Not Preempted, Remands Reddit v. Anthropic to State Court'",
+          "url": "https://www.crowell.com/en/insights/client-alerts/northern-district-of-california-court-holds-state-tort-and-contract-claims-not-preempted-by-federal-copyright-act-remands-reddit-v-anthropic-to-state-court",
+          "type": "other",
+          "year": 2026
+        },
+        {
+          "label": "Bloomberg Law — 'Anthropic Unlikely to Beat Reddit Scraping Suit, Judge Hints'",
+          "url": "https://news.bloomberglaw.com/business-and-practice/anthropic-unlikely-to-beat-reddit-scraping-suit-judge-hints",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "MLex — 'Reddit, Anthropic clash over whether copyright law bars Calif. scraping suit'",
+          "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2512913",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Mashable (via Yahoo) — 'Judge allows most of Reddit's lawsuit against Anthropic to proceed'",
+          "url": "https://www.yahoo.com/news/us/articles/judge-allows-most-reddits-lawsuit-155921694.html",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Mealey's — 'UCL, 2 Other Claims Survive Demurrer In Reddit's Scraping Suit Against Anthropic'",
+          "url": "https://www.mealeys.com/mealeys/mealeys-artificial-intelligence/articles/2534412",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "National Law Review — law-firm client alert on the September 2026 ruling in Reddit, Inc. v. Anthropic PBC",
+          "url": "https://natlawreview.com/article/terms-service-just-got-teeth-reddits-scraping-suit-against-anthropic-survives",
+          "type": "other",
+          "year": 2026
         }
       ],
       "url": "https://redditwatch.org/issues/reddit-v-anthropic-scraping-lawsuit-2025",
-      "updatedAt": "2026-08-04"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-v-perplexity-scraping-lawsuit-2025",
@@ -2378,7 +2599,7 @@
         "defamation-legal"
       ],
       "shortDescription": "Reddit sued Perplexity AI and three data-scraping intermediaries in federal court, alleging an industrial-scale scheme to harvest Reddit content from Google search results to feed AI products in violation of the DMCA.",
-      "fullDescription": "On October 22, 2025, Reddit filed a lawsuit in the U.S. District Court for the Southern District of New York against Perplexity AI and three data-scraping intermediaries: Oxylabs (Lithuania), AWMProxy (described in the complaint as a former Russian botnet), and SerpApi (Texas). Reddit's central legal theory rested on the Digital Millennium Copyright Act's anti-circumvention provisions, accompanied by claims for unjust enrichment and unfair competition.\n\nReddit alleged that after AI firms were blocked from accessing Reddit directly, they obtained its content indirectly by harvesting Google's indexed search results at massive scale, a practice it called 'data laundering.' Reddit subpoenaed Google, which confirmed it relies on an access control system called 'SearchGuard' to keep automated systems from obtaining wholesale search results. Reddit alleged the defendants disguised their scrapers as regular people and, during a two-week span in July, scraped almost three billion Google search-result pages containing Reddit text, URLs, images, and videos. Likening the defendants to bank robbers, Reddit described a honeypot test — content planted as 'the digital equivalent of marked bills' that could be found only in Google search results — and said that within hours, queries to Perplexity's answer engine produced the contents of that test post. After Reddit sent a cease-and-desist letter, it alleged, Perplexity's citations to Reddit content increased forty-fold.\n\nReddit chief legal officer Ben Lee called Oxylabs, AWMProxy, and SerpApi 'textbook examples' of scrapers that bypass technological protections to steal data, and said Perplexity was 'a willing customer of at least one of these scrapers.' Reddit framed the suit as protecting its paid licensing partnerships with OpenAI and Google and user privacy, and sought an injunction barring the companies from scraping Reddit content out of Google results or selling Reddit data.\n\nThe defendants pushed back publicly. Posting its response on Reddit itself, Perplexity denied wrongdoing, said its answer engine summarizes and cites Reddit discussions, that as an application-layer company it does not train AI models on content, and called the suit a 'show of force in Reddit's training data negotiations with Google and OpenAI,' writing, 'We won't be extorted.' SerpApi said Reddit never notified it before filing and vowed to defend itself in court, while Oxylabs said it was 'shocked and disappointed' and argued that no company should claim ownership of public data that does not belong to it.\n\nThe case quickly shaped the wider scraping-law landscape. Google, emboldened by Reddit's legal theory, filed its own DMCA suit against SerpApi in December 2025, citing Reddit's case. On July 20, 2026, a court granted SerpApi's motion to dismiss Google's case, finding Google had no DMCA standing because it did not own the content in its search results — a ruling DMCA specialist Meredith Rose of the nonprofit Public Knowledge said did not bode well for Reddit, whose own case faced a SerpApi motion-to-dismiss hearing the same week, with the judge focused on whether Reddit's agreement with Google actually authorized Google to protect its copyrighted content.\n\nUpdate: On July 31, 2026, Judge Paul A. Engelmayer ruled on the defendants' motions to dismiss the amended complaint, stating the court 'predominantly denies the motions to dismiss.' He sustained the DMCA anti-circumvention claims brought against both defendants under section 1201(a)(1)(A) and against SerpApi under section 1201(a)(2), and the civil-conspiracy claim under New York law against both defendants, while dismissing the section 1201(b) DMCA claim against SerpApi and the state-law unjust-enrichment and unfair-competition claims. The ruling decided the pleadings, not the underlying merits, and the case remained pending.",
+      "fullDescription": "On October 22, 2025, Reddit filed a lawsuit in the U.S. District Court for the Southern District of New York against Perplexity AI and three data-scraping intermediaries: Oxylabs (Lithuania), AWMProxy (described in the complaint as a former Russian botnet), and SerpApi (Texas). Reddit's central legal theory rested on the Digital Millennium Copyright Act's anti-circumvention provisions, accompanied by claims for unjust enrichment and unfair competition.\n\nReddit alleged that after AI firms were blocked from accessing Reddit directly, they obtained its content indirectly by harvesting Google's indexed search results at massive scale, a practice it called 'data laundering.' Reddit subpoenaed Google, which confirmed it relies on an access control system called 'SearchGuard' to keep automated systems from obtaining wholesale search results. Reddit alleged the defendants disguised their scrapers as regular people and, during a two-week span in July, scraped almost three billion Google search-result pages containing Reddit text, URLs, images, and videos. Likening the defendants to bank robbers, Reddit described a honeypot test — content planted as 'the digital equivalent of marked bills' that could be found only in Google search results — and said that within hours, queries to Perplexity's answer engine produced the contents of that test post. After Reddit sent a cease-and-desist letter, it alleged, Perplexity's citations to Reddit content increased forty-fold.\n\nReddit chief legal officer Ben Lee called Oxylabs, AWMProxy, and SerpApi 'textbook examples' of scrapers that bypass technological protections to steal data, and said Perplexity was 'a willing customer of at least one of these scrapers.' Reddit framed the suit as protecting its paid licensing partnerships with OpenAI and Google and user privacy, and sought an injunction barring the companies from scraping Reddit content out of Google results or selling Reddit data.\n\nThe defendants pushed back publicly. Posting its response on Reddit itself, Perplexity denied wrongdoing, said its answer engine summarizes and cites Reddit discussions, that as an application-layer company it does not train AI models on content, and called the suit a 'show of force in Reddit's training data negotiations with Google and OpenAI,' writing, 'We won't be extorted.' SerpApi said Reddit never notified it before filing and vowed to defend itself in court, while Oxylabs said it was 'shocked and disappointed' and argued that no company should claim ownership of public data that does not belong to it.\n\nThe case quickly shaped the wider scraping-law landscape. Google, emboldened by Reddit's legal theory, filed its own DMCA suit against SerpApi in December 2025, citing Reddit's case. On July 20, 2026, a court granted SerpApi's motion to dismiss Google's case, finding Google had no DMCA standing because it did not own the content in its search results — a ruling DMCA specialist Meredith Rose of the nonprofit Public Knowledge said did not bode well for Reddit, whose own case faced a SerpApi motion-to-dismiss hearing the same week, with the judge focused on whether Reddit's agreement with Google actually authorized Google to protect its copyrighted content.\n\nAccording to the complaint, the defendants allegedly circumvented Reddit's protections by masking their identities, rotating IP addresses, and scraping Reddit content indirectly — including by harvesting it from Google search-result pages — and then using or selling that data. The case was assigned to Judge Paul Engelmayer.\n\nUpdate: On July 31, 2026, Judge Paul A. Engelmayer ruled on the defendants' motions to dismiss the amended complaint, stating the court 'predominantly denies the motions to dismiss.' He sustained the DMCA anti-circumvention claims brought against both defendants under section 1201(a)(1)(A) and against SerpApi under section 1201(a)(2), and the civil-conspiracy claim under New York law against both defendants, while dismissing the section 1201(b) DMCA claim against SerpApi and the state-law unjust-enrichment and unfair-competition claims. The ruling decided the pleadings, not the underlying merits, and the case remained pending.",
       "impact": "The suit became a leading test of whether the DMCA's anti-circumvention rules can police 'data laundering' through third-party scrapers. It prompted Google to file a parallel DMCA suit against SerpApi, but the July 2026 dismissal of Google's case for lack of standing clouded Reddit's own path, leaving unresolved how far platforms can control scraping of user content from search results.",
       "redditResponse": "Reddit alleged 'industrial-scale' circumvention of its access controls, said its honeypot test caught Perplexity 'red-handed,' and argued the practice threatened both its licensing model and user privacy. Chief legal officer Ben Lee described the scraper defendants as 'textbook examples' of firms that bypass technological protections to steal data and resell it.",
       "arcs": [],
@@ -2418,10 +2639,36 @@
           "url": "https://www.courtlistener.com/docket/71720563/reddit-inc-v-serpapi-llc/",
           "type": "court",
           "year": 2026
+        },
+        {
+          "label": "PBS News — 'Reddit sues AI company over alleged industrial-scale scraping of its users' comments'",
+          "url": "https://www.pbs.org/newshour/nation/reddit-sues-ai-company-over-alleged-industrial-scale-scraping-of-its-users-comments",
+          "type": "news",
+          "year": 2025,
+          "archiveUrl": "https://web.archive.org/web/20251220110854/https://www.pbs.org/newshour/nation/reddit-sues-ai-company-over-alleged-industrial-scale-scraping-of-its-users-comments"
+        },
+        {
+          "label": "Reddit, Inc. complaint (Reuters-hosted PDF)",
+          "url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/xmpjezjawvr/REDDIT%20PERPLEXITY%20LAWSUIT%20complaint.pdf",
+          "type": "court",
+          "year": 2025,
+          "archiveUrl": "https://web.archive.org/web/20260612132320/https://fingfx.thomsonreuters.com/gfx/legaldocs/xmpjezjawvr/REDDIT%20PERPLEXITY%20LAWSUIT%20complaint.pdf"
+        },
+        {
+          "label": "MediaPost — 'Reddit Can Proceed With Scraping Claims Against Perplexity, SerpApi'",
+          "url": "https://www.mediapost.com/publications/article/416950/reddit-can-proceed-with-scraping-claims-against-pe.html",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Loeb & Loeb — 'Reddit Inc. v. SerpApi LLC'",
+          "url": "https://www.loeb.com/en/insights/publications/2026/08/reddit-v-serpapi-llc",
+          "type": "other",
+          "year": 2026
         }
       ],
       "url": "https://redditwatch.org/issues/reddit-v-perplexity-scraping-lawsuit-2025",
-      "updatedAt": "2026-08-30"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-rsl-licensing-standard-ai-scraping-2025",
@@ -2551,113 +2798,6 @@
       ],
       "url": "https://redditwatch.org/issues/reddit-australia-high-court-challenge-2025",
       "updatedAt": "2026-08-30"
-    },
-    {
-      "slug": "reddit-v-anthropic-ai-scraping-suit-2025",
-      "title": "Reddit sues Anthropic over alleged unlicensed scraping for AI training",
-      "date": "2025–2026",
-      "year": 2025,
-      "startYear": 2025,
-      "endYear": null,
-      "categories": [
-        "defamation-legal",
-        "ongoing-2024-2026"
-      ],
-      "shortDescription": "In June 2025 Reddit sued Anthropic, alleging it scraped Reddit content over 100,000 times to train Claude without a licence; in 2026 a court remanded the state-law claims back to California state court, where Anthropic's demurrer arguing federal preemption was argued in August 2026 with no ruling yet.",
-      "fullDescription": "On 4 June 2025 Reddit, Inc. filed suit against Anthropic, PBC, the AI company behind the Claude assistant, in San Francisco Superior Court (Case No. CGC-25-625892). Reddit alleged that Anthropic had scraped Reddit's content to train its models without a licensing agreement, in violation of Reddit's user agreement and terms governing automated access. The suit was part of a broader pattern in which Reddit, having struck paid data-licensing deals with other AI companies, moved aggressively against those it accused of taking its content without paying.\n\nReddit's complaint alleged that Anthropic accessed Reddit's site through automated means more than 100,000 times after July 2024, even after Anthropic had represented that it had blocked its bots from doing so, and that this activity disregarded Reddit's robots.txt and access restrictions. Notably, Reddit did not bring a copyright claim. Instead it asserted five state-law causes of action: breach of contract, unjust enrichment, trespass to chattels, tortious interference, and unfair competition under California's Section 17200. The choice to plead state-law theories rather than copyright was strategic and would prove central to the litigation's early procedural path.\n\nAnthropic removed the case to the U.S. District Court for the Northern District of California (Case No. 3:25-cv-05643), where it was assigned to Judge Trina Thompson. A key threshold dispute was whether Reddit's state-law claims were preempted by federal copyright law — which would keep the case in federal court — or whether they were genuinely distinct contract and tort claims that belonged in state court. The court signed its order on 28 March 2026, entered on the docket on 30 March 2026, holding that the claims were not preempted by the Copyright Act and remanding the case back to San Francisco Superior Court.\n\nAt that stage the litigation remained pending, with no ruling on the merits of whether Anthropic had in fact breached Reddit's terms or was liable for the conduct alleged. The remand decision was a procedural ruling about the proper forum, not a determination of liability, and Reddit's allegations about the scale and nature of the scraping remained allegations.\n\nFollowing the remand, Anthropic filed a demurrer in the state-court case arguing that Reddit's claims were nonetheless preempted by federal copyright law. Per MLex's Amy Miller (13 August 2026), Anthropic told the court the dispute was 'really a copyright fight in disguise' that should be preempted, while Reddit countered that Anthropic had violated 'the platform's privacy policies and other obligations governing how user data could be used.' The demurrer was argued on 12 August 2026. Per Bloomberg Law's Annelise Levy, the judge hearing the arguments 'repeatedly expressed doubt about Anthropic's arguments against Reddit's privacy claims,' though MLex reported that the judge 'gave no indication how he would rule.' No ruling had issued as of late August 2026, and the demurrer's outcome, like the underlying scraping allegations, remained undecided.\n\nFor an archive of Reddit controversies, the case is important as one of Reddit's own offensive lawsuits in the AI era, distinct from the separate action it brought against Perplexity and various scraper companies. It documents how Reddit converted the value of its user-generated content into a litigation and licensing strategy, asserting contract and unfair-competition theories rather than copyright to police unlicensed AI training. It also illustrates a live legal question of the period — the extent to which platform terms of service can be enforced against AI companies that ingest public-facing content — and should be described as a pending matter in which the underlying claims were not yet proven.",
-      "impact": "The suit was a flagship example of Reddit converting its user-generated content into a litigation-and-licensing strategy in the AI era, asserting contract and unfair-competition theories rather than copyright to police unlicensed scraping. The 2026 remand kept the case alive on novel state-law grounds and spotlighted a live legal question — how far platform terms of service can be enforced against AI companies ingesting public content — and by late August 2026 that question remained unresolved, with Anthropic's preemption-based demurrer argued but undecided and liability still unproven.",
-      "redditResponse": "The lawsuit was Reddit's own action; the company publicly framed it as enforcing its terms and protecting the value of its users' content against unlicensed AI training. Reddit's allegations about the scale of scraping remained allegations pending adjudication.",
-      "arcs": [],
-      "sources": [
-        {
-          "label": "CourtListener — Reddit, Inc. v. Anthropic, PBC (docket 3:25-cv-05643)",
-          "url": "https://www.courtlistener.com/docket/70704683/reddit-inc-v-anthropic-pbc/",
-          "type": "court",
-          "year": 2025,
-          "archiveUrl": "https://web.archive.org/web/20251021100901/https://www.courtlistener.com/docket/70704683/reddit-inc-v-anthropic-pbc/"
-        },
-        {
-          "label": "TechCrunch — 'Reddit sues Anthropic for allegedly not paying for training data'",
-          "url": "https://techcrunch.com/2025/06/04/reddit-sues-anthropic-for-allegedly-not-paying-for-training-data/",
-          "type": "news",
-          "year": 2025,
-          "archiveUrl": "https://web.archive.org/web/20260215032713/https://techcrunch.com/2025/06/04/reddit-sues-anthropic-for-allegedly-not-paying-for-training-data/"
-        },
-        {
-          "label": "Crowell & Moring — 'Court Holds State Tort and Contract Claims Not Preempted, Remands Reddit v. Anthropic to State Court'",
-          "url": "https://www.crowell.com/en/insights/client-alerts/northern-district-of-california-court-holds-state-tort-and-contract-claims-not-preempted-by-federal-copyright-act-remands-reddit-v-anthropic-to-state-court",
-          "type": "other",
-          "year": 2026
-        },
-        {
-          "label": "Bloomberg Law — 'Anthropic Unlikely to Beat Reddit Scraping Suit, Judge Hints'",
-          "url": "https://news.bloomberglaw.com/business-and-practice/anthropic-unlikely-to-beat-reddit-scraping-suit-judge-hints",
-          "type": "news",
-          "year": 2026
-        },
-        {
-          "label": "MLex — 'Reddit, Anthropic clash over whether copyright law bars Calif. scraping suit'",
-          "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2512913",
-          "type": "news",
-          "year": 2026
-        }
-      ],
-      "url": "https://redditwatch.org/issues/reddit-v-anthropic-ai-scraping-suit-2025",
-      "updatedAt": "2026-09-28"
-    },
-    {
-      "slug": "reddit-v-serpapi-perplexity-scraper-defendants-2025",
-      "title": "Reddit sues Perplexity and scraping firms over 'industrial-scale' data harvesting",
-      "date": "2025–2026",
-      "year": 2025,
-      "startYear": 2025,
-      "endYear": null,
-      "categories": [
-        "defamation-legal",
-        "ongoing-2024-2026"
-      ],
-      "shortDescription": "In October 2025 Reddit sued Perplexity AI alongside scraping companies Oxylabs, AWMProxy, and SerpApi, alleging an 'industrial-scale' operation to harvest Reddit content from Google results and sell or use it.",
-      "fullDescription": "On 22 October 2025 Reddit, Inc. filed suit in the U.S. District Court for the Southern District of New York (Case No. 1:25-cv-08736, captioned Reddit, Inc. v. SerpApi, LLC) against the AI search company Perplexity AI together with a group of data-scraping and proxy companies: Oxylabs UAB of Lithuania, AWMProxy, and SerpApi, LLC of Texas. The case was assigned to Judge Paul Engelmayer. Reddit alleged that the defendants had engaged in what it described as an 'industrial-scale' operation to harvest Reddit's content without authorisation.\n\nAccording to the complaint, the defendants allegedly circumvented Reddit's protections by masking their identities, rotating IP addresses, and scraping Reddit content indirectly — including by harvesting it from Google search-result pages — and then using or selling that data. Reddit framed the scraping companies as supplying the infrastructure and Perplexity as a downstream beneficiary that used the improperly obtained content. Reddit's claims included a violation of the Digital Millennium Copyright Act's anti-circumvention provisions (Section 1201), along with unjust enrichment and unfair competition.\n\nWhile Reddit's dispute with Perplexity itself had been the subject of earlier public friction, the inclusion of the proxy and scraping companies — Oxylabs, AWMProxy, and SerpApi — as named defendants was the distinctive feature of this action. It reflected Reddit's strategy of targeting not only the AI companies that allegedly use scraped content but also the intermediaries that allegedly enable large-scale collection, attacking the supply chain of unauthorised data harvesting.\n\nThe case was pending, with oral argument reported to be scheduled for mid-2026 and no ruling had yet issued on the pending motions to dismiss. Reddit's characterisations of the defendants' conduct as unlawful and 'industrial-scale' were its allegations, which the defendants would have the opportunity to contest; no court had found the defendants liable at the stage described.\n\nFor an archive of Reddit controversies, the case complements Reddit's separate suit against Anthropic and documents the company's broader litigation campaign over the value of its user-generated content in the AI era. It is best framed around the scraper and proxy co-defendants, since the friction with Perplexity specifically had already been covered elsewhere; the novel element here is Reddit's attempt to hold the data-harvesting intermediaries legally responsible. The entry illustrates how Reddit, having monetised licensed access to its content, pursued those it accused of taking that content for free, and how anti-circumvention law became a tool in disputes over AI training and search data.\n\nUpdate: On 31 July 2026, Judge Paul A. Engelmayer ruled on the defendants' motions to dismiss the amended complaint, writing that the court 'predominantly denies the motions to dismiss.' He sustained the DMCA anti-circumvention claims brought against both defendants under section 1201(a)(1)(A) and against SerpApi under section 1201(a)(2), and the civil-conspiracy claim under New York law against both defendants, while dismissing the section 1201(b) DMCA claim against SerpApi and the state-law unjust-enrichment and unfair-competition claims. The ruling resolved the pleading-stage motions rather than the ultimate merits, and the case remained pending toward further proceedings.",
-      "impact": "By naming proxy and scraping firms — Oxylabs, AWMProxy, and SerpApi — alongside Perplexity, Reddit attacked the supply chain of unauthorised data harvesting, not just downstream AI users. The suit, invoking DMCA anti-circumvention law, complemented Reddit's Anthropic action and exemplified its broader campaign to monetise and legally protect user-generated content in the AI era, with liability unproven as the case proceeded.",
-      "redditResponse": "The lawsuit was Reddit's own action; the company publicly characterised the defendants' conduct as unauthorised 'industrial-scale' scraping. Those characterisations were Reddit's allegations, subject to challenge by the defendants, with no merits ruling at the stage described.",
-      "arcs": [],
-      "sources": [
-        {
-          "label": "CourtListener — Reddit, Inc. v. SerpApi, LLC (docket 1:25-cv-08736)",
-          "url": "https://www.courtlistener.com/docket/71720563/reddit-inc-v-serpapi-llc/",
-          "type": "court",
-          "year": 2025,
-          "archiveUrl": "https://web.archive.org/web/20251026212410/https://www.courtlistener.com/docket/71720563/reddit-inc-v-serpapi-llc/"
-        },
-        {
-          "label": "PBS News — 'Reddit sues AI company over alleged industrial-scale scraping of its users' comments'",
-          "url": "https://www.pbs.org/newshour/nation/reddit-sues-ai-company-over-alleged-industrial-scale-scraping-of-its-users-comments",
-          "type": "news",
-          "year": 2025,
-          "archiveUrl": "https://web.archive.org/web/20251220110854/https://www.pbs.org/newshour/nation/reddit-sues-ai-company-over-alleged-industrial-scale-scraping-of-its-users-comments"
-        },
-        {
-          "label": "Reddit, Inc. complaint (Reuters-hosted PDF)",
-          "url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/xmpjezjawvr/REDDIT%20PERPLEXITY%20LAWSUIT%20complaint.pdf",
-          "type": "court",
-          "year": 2025,
-          "archiveUrl": "https://web.archive.org/web/20260612132320/https://fingfx.thomsonreuters.com/gfx/legaldocs/xmpjezjawvr/REDDIT%20PERPLEXITY%20LAWSUIT%20complaint.pdf"
-        },
-        {
-          "label": "MediaPost — 'Reddit Can Proceed With Scraping Claims Against Perplexity, SerpApi'",
-          "url": "https://www.mediapost.com/publications/article/416950/reddit-can-proceed-with-scraping-claims-against-pe.html",
-          "type": "news",
-          "year": 2026
-        },
-        {
-          "label": "Loeb & Loeb — 'Reddit Inc. v. SerpApi LLC'",
-          "url": "https://www.loeb.com/en/insights/publications/2026/08/reddit-v-serpapi-llc",
-          "type": "other",
-          "year": 2026
-        }
-      ],
-      "url": "https://redditwatch.org/issues/reddit-v-serpapi-perplexity-scraper-defendants-2025",
-      "updatedAt": "2026-09-28"
     },
     {
       "slug": "sissel-reddit-interstate-threats-conviction-2025",
@@ -3093,10 +3233,10 @@
         "defamation-legal",
         "ongoing-2024-2026"
       ],
-      "shortDescription": "Investors filed a securities class action alleging Reddit misled the market about how Google's AI search features were eroding its user traffic, after the stock fell sharply in May 2025; the case is pending in the Northern District of California.",
-      "fullDescription": "Following Reddit's March 2024 initial public offering, the company became subject to the securities-fraud exposure that comes with being publicly traded. In June 2025 a putative class action, Tamraz, Jr. v. Reddit, Inc. (No. 3:25-cv-05144), was filed in the U.S. District Court for the Northern District of California and assigned to Judge James Donato. The named defendants include Reddit and senior executives identified in the filing as CEO Steve Huffman, CFO Drew Vollero, and COO Jennifer Wong.\n\nThe complaint asserts claims under Sections 10(b) and 20(a) of the Securities Exchange Act and SEC Rule 10b-5. According to the plaintiffs' allegations — which are claims, not findings — Reddit misrepresented or downplayed how Google's AI-powered search features, including AI Overviews and so-called 'zero-click' search results, were harming Reddit's referral traffic and user growth. The proposed class period runs from 29 October 2024 to 20 May 2025.\n\nThe suit ties the alleged misstatements to specific stock movements. The complaint points to a drop of roughly four percent around 1-2 May 2025 and a steeper decline of about nine percent on 20-21 May 2025, when the shares fell to around $95.85. Plaintiffs contend that these declines reflected the market learning the truth about the impact of changing search dynamics on Reddit's business, after the company had allegedly reassured investors.\n\nNumerous plaintiffs'-side law firms publicized investigations and lead-plaintiff deadlines tied to the RDDT ticker, with a lead-plaintiff deadline in mid-August 2025. Despite the volume of these announcements, they generally relate to this single consolidated action rather than to multiple separate lawsuits. As of the most recent available records, the case remained in its early stages, with no dismissal, settlement, or judgment.\n\nThe case illustrates a new category of legal risk for Reddit that simply did not exist before its IPO: shareholder litigation over the accuracy of its public statements about user metrics and traffic. Because so much of Reddit's value proposition rests on engagement figures and on the durability of its traffic in an AI-mediated search environment, disputes over how it characterizes those metrics are likely to be a recurring feature of its life as a public company. Nothing in the suit has been proven; the allegations remain to be tested.",
+      "shortDescription": "Investors filed a securities class action alleging Reddit misled the market about how Google's AI search features were eroding its user traffic, after the stock fell sharply in May 2025. In the Northern District of California, the court granted a stipulation concerning a second amended complaint on 9 October 2026, and the docket entries reviewed on 21 October 2026 showed no ruling on the motion to dismiss.",
+      "fullDescription": "Following Reddit's March 2024 initial public offering, the company became subject to the securities-fraud exposure that comes with being publicly traded. In June 2025 a putative class action, Tamraz, Jr. v. Reddit, Inc. (No. 3:25-cv-05144), was filed in the U.S. District Court for the Northern District of California and assigned to Judge James Donato. The named defendants include Reddit and senior executives identified in the filing as CEO Steve Huffman, CFO Drew Vollero, and COO Jennifer Wong.\n\nThe complaint asserts claims under Sections 10(b) and 20(a) of the Securities Exchange Act and SEC Rule 10b-5. According to the plaintiffs' allegations — which are claims, not findings — Reddit misrepresented or downplayed how Google's AI-powered search features, including AI Overviews and so-called 'zero-click' search results, were harming Reddit's referral traffic and user growth. The proposed class period runs from 29 October 2024 to 20 May 2025.\n\nThe suit ties the alleged misstatements to specific stock movements. The complaint points to a drop of roughly four percent around 1-2 May 2025 and a steeper decline of about nine percent on 20-21 May 2025, when the shares fell to around $95.85. Plaintiffs contend that these declines reflected the market learning the truth about the impact of changing search dynamics on Reddit's business, after the company had allegedly reassured investors.\n\nNumerous plaintiffs'-side law firms publicized investigations and lead-plaintiff deadlines tied to the RDDT ticker, with a lead-plaintiff deadline in mid-August 2025. Despite the volume of these announcements, they generally relate to this single consolidated action rather than to multiple separate lawsuits. According to the CourtListener docket entries reviewed on 21 October 2026, a May 2026 order continued the hearing on the motion to dismiss (Dkt. No. 50) to 13 August 2026, and a transcript was ordered in September 2026 for proceedings held before Judge Donato on that date. On 9 October 2026 Judge Donato granted a stipulation concerning a second amended complaint. No ruling on the motion to dismiss, dismissal, settlement, or judgment appeared in those entries.\n\nThe case illustrates a new category of legal risk for Reddit that simply did not exist before its IPO: shareholder litigation over the accuracy of its public statements about user metrics and traffic. Because so much of Reddit's value proposition rests on engagement figures and on the durability of its traffic in an AI-mediated search environment, disputes over how it characterizes those metrics are likely to be a recurring feature of its life as a public company. Nothing in the suit has been proven; the allegations remain to be tested.",
       "impact": "The suit marked the first significant securities class action against Reddit as a public company, framing the durability of its user traffic in an AI-driven search environment as a matter of investor disclosure. Win or lose, it signaled that Reddit's statements about engagement and growth metrics would now face shareholder scrutiny and litigation risk it never carried as a private company.",
-      "redditResponse": "Reddit had not, in the available record, filed a substantive response resolving the claims; the case remained pending in its early stages. The allegations are unproven, and Reddit has consistently characterized its metrics disclosures as accurate in its public filings.",
+      "redditResponse": "The docket entries reviewed on 21 October 2026 referred to a motion to dismiss (Dkt. No. 50) on which no ruling appeared. The allegations are unproven, and Reddit has consistently characterized its metrics disclosures as accurate in its public filings.",
       "arcs": [
         "reddit-wall-street-era"
       ],
@@ -3121,7 +3261,7 @@
         }
       ],
       "url": "https://redditwatch.org/issues/tamraz-v-reddit-securities-fraud-class-action-2025",
-      "updatedAt": "2026-08-04"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-accidental-mass-ban-nsfw-subreddits-2025",
@@ -4112,9 +4252,9 @@
         "policy-revolts"
       ],
       "shortDescription": "The EU's Digital Services Act imposed new transparency, point-of-contact, and content-moderation obligations on Reddit, which the European Commission designated a Very Large Online Platform on 31 August 2026 after Reddit reported 57.2 million average monthly EU users.",
-      "fullDescription": "The EU's Digital Services Act (DSA) imposed binding obligations on online platforms operating in the European Union, including transparency reporting, designated points of contact for users and authorities, statements of reasons for content actions, and user appeal mechanisms. The law phased in over 2023 and 2024: the European Commission designated the first 19 Very Large Online Platforms and search engines on April 25, 2023, requiring that group to comply from August 25, 2023, while most other services — including Reddit — were given 15 months, until February 17, 2024, to meet the general obligations.\n\nThe heaviest tier applies to platforms with more than 45 million EU monthly active users, roughly 10 percent of the EU population. Platforms must publicly report their active-user numbers and update them at least every six months, and the Commission designates VLOPs on that basis. Reddit's own disclosures had put it near the line for months — as of January 2026 the company reported no more than 52.2 million monthly active recipients in the EU, calculated as an average over July through December 2025 — and on August 31, 2026 the European Commission designated Reddit, alongside Roblox and, as a search engine, ChatGPT, as a Very Large Online Platform, citing an average of 57.2 million monthly active EU users over the six months to March 2026. Commission executive vice-president Henna Virkkunen said the designations meant the three services 'will now be held to a higher standard of scrutiny and accountability in the European Union, in line with their large impact on our citizens and society.' The designation gave Reddit four months, until the end of November 2026, to comply with the DSA's heaviest obligations, including annual systemic-risk assessments covering illegal content, protection of minors, users' mental and physical wellbeing, fundamental rights and electoral processes, plus independent audits and data-sharing with regulators and vetted researchers; the move brought the total number of platforms and search engines in the DSA's strictest tier to 28, supervised by the Commission in cooperation with national Digital Services Coordinators.\n\nReddit built out a DSA compliance apparatus well before the designation. It designated single points of contact for EU users and authorities, opened an EU illegal-content reporting channel that prioritizes reports from designated trusted flaggers, listed sexually explicit content, graphic violence and gambling as categories restricted for EU users under 18, and began publishing annual DSA transparency reports under Article 15, releasing editions covering 2024 and 2025 through its Transparency Center. The company also published separate EU transparency reports under the bloc's Terrorist Content Online Regulation (Regulation (EU) 2021/784).\n\nThe DSA nonetheless drew Reddit into the EU's enforcement orbit as regulators tested compliance across the sector. By November 2025 the Commission had opened 14 investigations into designated platforms including AliExpress, Facebook, Instagram, Temu, TikTok and X, and on December 5, 2025 it issued its first non-compliance fine under the law — 120 million euros against X over deceptive 'verified account' design, advertising-transparency failures and barriers to researcher data access. For a company that built its identity around volunteer moderation and light-touch governance, the DSA marked a shift toward mandated, auditable processes and recurring public reporting, a shift that culminated in Reddit's own VLOP designation two and a half years after the general obligations first took effect.",
-      "impact": "The DSA forced Reddit to adopt formal EU-facing transparency reporting, appeal mechanisms, trusted-flagger channels and regulatory points of contact, and its growing EU user base — 57.2 million average monthly active users by early 2026 — ultimately tipped it into the Commission's strictest tier: on 31 August 2026 the Commission designated Reddit a Very Large Online Platform, giving it until the end of November 2026 to meet obligations including independent audits and systemic-risk assessments. The Commission's earlier enforcement wave, including 14 investigations and a 120-million-euro fine against X in December 2025, had already signalled the concrete stakes of the regime Reddit now operates under in Europe.",
-      "redditResponse": "Reddit published DSA guidance for EU users, designated points of contact for users and authorities, stood up an EU illegal-content reporting form with priority handling for trusted flaggers, restricted sexually explicit content, graphic violence and gambling for users under 18, and disclosed its EU monthly-active-recipient counts as required, releasing annual DSA transparency reports for 2024 and 2025 plus separate EU Terrorist Content Online Regulation reports. After the European Commission designated it a Very Large Online Platform on 31 August 2026, citing 57.2 million average monthly EU users, Reddit had until the end of November 2026 to meet the DSA's heaviest obligations, including independent audits and systemic-risk assessments.",
+      "fullDescription": "The EU's Digital Services Act (DSA) imposed binding obligations on online platforms operating in the European Union, including transparency reporting, designated points of contact for users and authorities, statements of reasons for content actions, and user appeal mechanisms. The law phased in over 2023 and 2024: the European Commission designated the first 19 Very Large Online Platforms and search engines on April 25, 2023, requiring that group to comply from August 25, 2023, while most other services — including Reddit — were given 15 months, until February 17, 2024, to meet the general obligations.\n\nThe heaviest tier applies to platforms with more than 45 million EU monthly active users, roughly 10 percent of the EU population. Platforms must publicly report their active-user numbers and update them at least every six months, and the Commission designates VLOPs on that basis. Reddit's own disclosures had put it near the line for months — as of January 2026 the company reported no more than 52.2 million monthly active recipients in the EU, calculated as an average over July through December 2025 — and on August 31, 2026 the European Commission designated Reddit, alongside Roblox and, as a search engine, ChatGPT, as a Very Large Online Platform. The Commission said the designated services had declared at least 45 million average monthly users in the EU; Euronews reported that Reddit's figure was 57.2 million over the six months ending March 2026. Commission executive vice-president Henna Virkkunen said the designations meant the three services 'will now be held to a higher standard of scrutiny and accountability in the European Union, in line with their large impact on our citizens and society.' The designation gave Reddit four months from designation, i.e. by January 2027, to comply with the DSA's heaviest obligations, including annual systemic-risk assessments covering illegal content, protection of minors, users' mental and physical wellbeing, fundamental rights and electoral processes, plus independent audits and data-sharing with regulators and vetted researchers; the move brought the total number of platforms and search engines in the DSA's strictest tier to 28, supervised by the Commission in cooperation with national Digital Services Coordinators.\n\nReddit built out a DSA compliance apparatus well before the designation. It designated single points of contact for EU users and authorities, opened an EU illegal-content reporting channel that prioritizes reports from designated trusted flaggers, listed sexually explicit content, graphic violence and gambling as categories restricted for EU users under 18, and began publishing annual DSA transparency reports under Article 15, releasing editions covering 2024 and 2025 through its Transparency Center. The company also published separate EU transparency reports under the bloc's Terrorist Content Online Regulation (Regulation (EU) 2021/784).\n\nThe DSA nonetheless drew Reddit into the EU's enforcement orbit as regulators tested compliance across the sector. By November 2025 the Commission had opened 14 investigations into designated platforms including AliExpress, Facebook, Instagram, Temu, TikTok and X, and on December 5, 2025 it issued its first non-compliance fine under the law — 120 million euros against X over deceptive 'verified account' design, advertising-transparency failures and barriers to researcher data access. For a company that built its identity around volunteer moderation and light-touch governance, the DSA marked a shift toward mandated, auditable processes and recurring public reporting, a shift that culminated in Reddit's own VLOP designation two and a half years after the general obligations first took effect.",
+      "impact": "The DSA forced Reddit to adopt formal EU-facing transparency reporting, appeal mechanisms, trusted-flagger channels and regulatory points of contact, and its growing EU user base — 57.2 million average monthly active users by early 2026 — ultimately tipped it into the Commission's strictest tier: on 31 August 2026 the Commission designated Reddit a Very Large Online Platform, giving it four months from designation, i.e. by January 2027, to meet obligations including independent audits and systemic-risk assessments. The Commission's earlier enforcement wave, including 14 investigations and a 120-million-euro fine against X in December 2025, had already signalled the concrete stakes of the regime Reddit now operates under in Europe.",
+      "redditResponse": "Reddit published DSA guidance for EU users, designated points of contact for users and authorities, stood up an EU illegal-content reporting form with priority handling for trusted flaggers, restricted sexually explicit content, graphic violence and gambling for users under 18, and disclosed its EU monthly-active-recipient counts as required, releasing annual DSA transparency reports for 2024 and 2025 plus separate EU Terrorist Content Online Regulation reports. After the European Commission designated it a Very Large Online Platform on 31 August 2026 (the Commission said designated services had declared at least 45 million average monthly EU users; Euronews reported Reddit's figure as 57.2 million), Reddit had four months from designation, i.e. by January 2027, to meet the DSA's heaviest obligations, including independent audits and systemic-risk assessments.",
       "arcs": [
         "regulatory-wave"
       ],
@@ -4128,6 +4268,12 @@
         {
           "label": "European Commission — Supervision of the designated very large online platforms and search engines under DSA",
           "url": "https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses",
+          "type": "official",
+          "year": 2026
+        },
+        {
+          "label": "European Commission — Commission designates ChatGPT, Reddit, Roblox under Digital Services Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-chatgpt-reddit-roblox-under-digital-services-act",
           "type": "official",
           "year": 2026
         },
@@ -4151,7 +4297,7 @@
         }
       ],
       "url": "https://redditwatch.org/issues/reddit-eu-dsa-compliance",
-      "updatedAt": "2026-09-28"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-mandatory-admin-approval-private-communities-2024",
@@ -13104,9 +13250,9 @@
         "crime-illicit-markets"
       ],
       "shortDescription": "Indonesia blocked Reddit in 2014 over nudity, and Russia's Roskomnadzor blocked the entire site in August 2015 over a single post explaining how to grow psilocybin mushrooms, illustrating how individual content disputes triggered nationwide bans.",
-      "fullDescription": "Two national governments blocked Reddit in the mid-2010s over discrete content disputes, in episodes that together illustrate how a single category of user-generated content can expose an entire platform to nationwide censorship.\n\nIndonesia blocked Reddit in 2014 as part of a wider crackdown on online pornography conducted under the government's 'Internet Sehat' (Healthy Internet) program. The Ministry of Communication and Information Technology targeted Reddit for hosting nudity and sexual content, and blocked Vimeo and Imgur in the same sweep. The Indonesian block proved long-lasting; in later years officials indicated that such platforms could regain access only by registering as Electronic System Operators (PSEs) under the country's tightening intermediary-regulation regime. The block reflected Indonesia's broad, category-based filtering rather than a dispute over any one post.\n\nRussia's block in 2015 was the more dramatic illustration of the same dynamic. Acting on a request from the Federal Drug Control Service, the media regulator Roskomnadzor demanded in August 2015 that Reddit remove a post — a roughly two-year-old thread describing minimal and reliable methods for growing Psilocybe ('magic') mushrooms. Reddit had not removed the post in response to earlier requests. Because Reddit served its traffic over HTTPS, Russian internet service providers could not selectively block the single offending page, so the practical effect of enforcing the order was to block the entire reddit.com domain nationwide on about August 12, 2015.\n\nThe whole-site block over a single, years-old page drew international attention as a strikingly disproportionate response and as a case study in how encryption changes the mechanics of state censorship: an all-or-nothing block became the only technical option available to the regulator. Coverage at the time noted that the episode exposed both the bluntness of Russia's filtering tools and the leverage that a single piece of content could give the state over a global platform.\n\nReddit resolved the Russian standoff quickly by geoblocking the specific magic-mushroom post for Russian IP addresses rather than removing it globally. Roskomnadzor confirmed compliance, and the nationwide block was lifted within roughly 24 hours, on about August 13, 2015. The contrast between the two cases is instructive: Reddit complied with a narrow, targeted demand in Russia to restore access, while it made no comparable accommodation in Indonesia, where the objection was to a whole category of content rather than a single removable item.\n\nTogether the episodes demonstrated Reddit's uneven, jurisdiction-specific approach to content-removal demands, and how the platform's exposure to nationwide blocking forced reactive compliance decisions that varied sharply depending on whether a government's objection could be satisfied by removing or geofencing one post.",
-      "impact": "The two blocks demonstrated Reddit's exposure to nationwide censorship over individual posts or content categories, and forced the company into reactive, jurisdiction-specific content decisions — geoblocking a single post to restore access in Russia within a day, while remaining blocked in Indonesia over a broader pornography objection that no single removal could satisfy. The Russian case also became a widely cited example of how HTTPS turns targeted takedown demands into all-or-nothing site blocks.",
-      "redditResponse": "In Russia, Reddit complied with Roskomnadzor by geoblocking the specific magic-mushroom post for Russian users rather than removing it globally, which led to the nationwide block being lifted within about a day. Reddit made no comparable accommodation in Indonesia, where the objection concerned a whole category of content.",
+      "fullDescription": "Two national governments blocked Reddit in the mid-2010s over discrete content disputes, in episodes that together illustrate how a single category of user-generated content can expose an entire platform to nationwide censorship.\n\nIndonesia blocked Reddit in 2014 as part of a wider crackdown on online pornography conducted under the government's 'Internet Sehat' (Healthy Internet) program. The Ministry of Communication and Information Technology targeted Reddit for hosting nudity and sexual content, and blocked Vimeo and Imgur in the same sweep. The Indonesian block proved long-lasting; in later years officials indicated that such platforms could regain access only by registering as Electronic System Operators (PSEs) under the country's tightening intermediary-regulation regime. The block reflected Indonesia's broad, category-based filtering rather than a dispute over any one post.\n\nRussia's block in 2015 was the more dramatic illustration of the same dynamic. Acting on a request from the Federal Drug Control Service, the media regulator Roskomnadzor demanded in August 2015 that Reddit remove a post — a roughly two-year-old thread describing minimal and reliable methods for growing Psilocybe ('magic') mushrooms. Reddit had not removed the post in response to earlier requests. Because Reddit served its traffic over HTTPS, Russian internet service providers could not selectively block the single offending page, so the practical effect of enforcing the order was to block the entire reddit.com domain nationwide on about August 12, 2015.\n\nThe whole-site block over a single, years-old page drew international attention as a strikingly disproportionate response and as a case study in how encryption changes the mechanics of state censorship: an all-or-nothing block became the only technical option available to the regulator. Coverage at the time noted that the episode exposed both the bluntness of Russia's filtering tools and the leverage that a single piece of content could give the state over a global platform.\n\nReddit resolved the Russian standoff quickly by geoblocking the specific magic-mushroom post for Russian IP addresses rather than removing it globally. Roskomnadzor confirmed compliance, and the nationwide block was lifted within roughly 24 hours, on about August 13, 2015. The contrast between the two cases is instructive: Reddit complied with a narrow, targeted demand in Russia to restore access, while it made no comparable accommodation in Indonesia at the time; in July 2026 Komdigi said access was restored after Reddit implemented geoblocking and removed illegal content (Antara, Detik). The Indonesian objection was to a whole category of content rather than a single removable item.\n\nTogether the episodes demonstrated Reddit's uneven, jurisdiction-specific approach to content-removal demands, and how the platform's exposure to nationwide blocking forced reactive compliance decisions that varied sharply depending on whether a government's objection could be satisfied by removing or geofencing one post.",
+      "impact": "The two blocks demonstrated Reddit's exposure to nationwide censorship over individual posts or content categories, and forced the company into reactive, jurisdiction-specific content decisions — geoblocking a single post to restore access in Russia within a day, while remaining blocked in Indonesia over a broader pornography objection that no single removal could satisfy, until access was restored in July 2026. The Russian case also became a widely cited example of how HTTPS turns targeted takedown demands into all-or-nothing site blocks.",
+      "redditResponse": "In Russia, Reddit complied with Roskomnadzor by geoblocking the specific magic-mushroom post for Russian users rather than removing it globally, which led to the nationwide block being lifted within about a day. Reddit made no comparable accommodation in Indonesia at the time; in July 2026 Komdigi said access was restored after Reddit implemented geoblocking and removed illegal content (Antara, Detik).",
       "arcs": [],
       "sources": [
         {
@@ -13138,10 +13284,22 @@
           "url": "https://en.wikipedia.org/wiki/Internet_censorship_in_Indonesia",
           "type": "other",
           "year": 2014
+        },
+        {
+          "label": "Antara — Indonesia lifts 11-year Reddit ban after regulatory compliance",
+          "url": "https://en.antaranews.com/news/421473/indonesia-lifts-11-year-reddit-ban-after-regulatory-compliance",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Detik — Reddit bisa diakses lagi usai diblokir Komdigi 11 tahun",
+          "url": "https://inet.detik.com/law-and-policy/d-8558798/reddit-bisa-diakses-lagi-usai-diblokir-komdigi-11-tahun",
+          "type": "news",
+          "year": 2026
         }
       ],
       "url": "https://redditwatch.org/issues/reddit-blocked-indonesia-russia",
-      "updatedAt": "2026-08-04"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "reddit-thefappening-involuntary-porn-ban-2015",
@@ -13827,17 +13985,17 @@
     {
       "slug": "reddit-blocked-indonesia-2014",
       "title": "Indonesia's 'Internet Positif' Block of Reddit",
-      "date": "May 2014",
+      "date": "May 2014 – July 2026",
       "year": 2014,
       "startYear": 2014,
-      "endYear": null,
+      "endYear": 2026,
       "categories": [
         "policy-revolts"
       ],
-      "shortDescription": "Indonesia blocked Reddit (alongside Vimeo and Imgur) in 2014 under its 'Internet Positif' anti-pornography filtering regime, and the block has persisted for over a decade.",
+      "shortDescription": "Indonesia blocked Reddit (alongside Vimeo and Imgur) in 2014 under its 'Internet Positif' anti-pornography filtering regime; the block persisted for over a decade, until the government restored access in early July 2026.",
       "fullDescription": "In May 2014, during an online pornography crackdown, the Indonesian government blocked Reddit along with Vimeo and Imgur, citing the presence of nudity and sexual content. The blocking was carried out through 'Trust Positif' (popularly called 'Internet Positif'), the state's official filtering system used to restrict sites deemed to contain 'negative content' such as pornography and gambling. The action was formalised under a 2014 Ministerial Regulation that designated the government's filtering apparatus as the official blocking provider, giving the Communications and Information Ministry, then known as Kominfo, broad authority to restrict access to foreign sites.\n\nThe block's history is more tangled than a single uninterrupted ban. According to the Open Observatory of Network Interference (OONI), the ban on Vimeo and Reddit was lifted in November 2014 following the election of the country's new government. Yet when OONI analysed network measurements collected from 21 local vantage points between 22 June 2016 and 1 March 2017, it confirmed the blocking of 161 websites in Indonesia and found Vimeo and Reddit still blocked in some networks more than two years after the official reversal. Reddit alone presented 76 block pages during the testing, implemented through DNS hijacking.\n\nOONI attributed the persistence to the design of the 2014 decree, under which Indonesian ISPs are granted the authority to ban 'negative content' at their own discretion, regardless of whether a site appears on the ministry's official Trust Positif blocklists. Blocking often proceeded at the initiative of the dominant state provider Telkom, producing uneven blocking of prominent sites such as Vimeo, Netflix, Imgur and Reddit across different networks. The researchers observed that reddit.com \"is mostly known as a web forum (rather than as a pornographic site)\" and suggested it \"may have been blocked for hosting some pornographic content and for enabling heated religious and political debates.\"\n\nA decade later the block remained a fact of Indonesian internet life. A February 2024 Tempo explainer counted Reddit and Vimeo among the non-pornography, non-gambling sites the government has blocked, noting that Reddit is a community discussion site like the local forum Kaskus, and walked readers through the standard workarounds: proxy servers, a Google Chrome VPN extension, and dedicated VPN applications. The regulatory framework had meanwhile hardened; in November 2020, Ministerial Regulation 5 (MR5) was implemented, introducing a number of major obligations on all private electronic service operators doing business in Indonesia, including registration and rapid content-takedown duties backed by the threat of blocking.",
-      "impact": "The Reddit block became a standing case study in how loosely supervised filtering outlives its official justification: even after the government lifted the ban in November 2014, ISP-level discretion under the 2014 decree kept Reddit dark on many Indonesian networks, and OONI cited the case in arguing for oversight to ensure \"that sites are unblocked after bans are lifted.\" As of 2024, users in one of the world's most populous countries still reached the platform mainly through proxies and VPNs.",
-      "redditResponse": "Reddit reportedly did not engage with Indonesian regulators to seek selective content restrictions, and the company has not publicly contested the long-running block; no formal Reddit response is documented.",
+      "impact": "The Reddit block became a standing case study in how loosely supervised filtering outlives its official justification: even after the government lifted the ban in November 2014, ISP-level discretion under the 2014 decree kept Reddit dark on many Indonesian networks, and OONI cited the case in arguing for oversight to ensure \"that sites are unblocked after bans are lifted.\" Until mid-2026, users in one of the world's most populous countries still reached the platform mainly through proxies and VPNs; Antara described it as generally accessible only through VPNs or alternative DNS services. In early July 2026 access was restored. Katadata reported on 2 July 2026 that reddit.com no longer appeared in the government's TrustPositif database, noting that Komdigi had not yet given an official explanation. On 3 July Alexander Sabar, Director General of Digital Space Monitoring at the Communication and Digital Affairs Ministry (Komdigi), said the ministry had approved normalising access after a hearing and a review of Reddit's compliance with Indonesian regulations, acknowledging Reddit's geoblocking for Indonesia and its removal of content the government classified as illegal, chiefly gambling and pornography (Antara, Detik). Sabar added that Reddit's operator remained obliged to register as a private electronic system organizer (PSE). The reports differ on when the block began: Katadata dated it to 2014, Antara to 2015, and both described it as lasting 11 years.",
+      "redditResponse": "Until 2026, Reddit reportedly did not engage with Indonesian regulators to seek selective content restrictions, and the company had not publicly contested the long-running block; no formal Reddit response is documented. In July 2026 Komdigi's Sabar said the ministry had held a hearing with Reddit and had found that Reddit applied geoblocking for Indonesia and restricted or removed illegal content; no statement from Reddit itself appears in the coverage reviewed.",
       "arcs": [
         "reddit-blocked-worldwide"
       ],
@@ -13859,10 +14017,28 @@
           "url": "https://en.tempo.co/read/1833813/here-are-3-ways-to-get-rid-of-indonesias-positive-internet-blockade",
           "type": "news",
           "year": 2024
+        },
+        {
+          "label": "ANTARA — Indonesia lifts 11-year Reddit ban after regulatory compliance",
+          "url": "https://en.antaranews.com/news/421473/indonesia-lifts-11-year-reddit-ban-after-regulatory-compliance",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "detikInet — Reddit Bisa Diakses Lagi Usai Diblokir Komdigi 11 Tahun",
+          "url": "https://inet.detik.com/law-and-policy/d-8558798/reddit-bisa-diakses-lagi-usai-diblokir-komdigi-11-tahun",
+          "type": "news",
+          "year": 2026
+        },
+        {
+          "label": "Katadata — Reddit Bisa Diakses Lagi di Indonesia Setelah 11 Tahun Diblokir",
+          "url": "https://katadata.co.id/digital/teknologi/6a4617ec944b0/reddit-bisa-diakses-lagi-di-indonesia-setelah-11-tahun-diblokir",
+          "type": "news",
+          "year": 2026
         }
       ],
       "url": "https://redditwatch.org/issues/reddit-blocked-indonesia-2014",
-      "updatedAt": "2026-08-04"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "photoplunder-involuntary-imagery-communities",
@@ -15560,53 +15736,6 @@
       "updatedAt": "2026-08-04"
     },
     {
-      "slug": "reddit-jailbait-2011-takedown-cnn-child-safety-reckoning",
-      "title": "The r/jailbait Takedown: Reddit's First Child-Safety Reckoning (2011)",
-      "date": "October 2011",
-      "year": 2011,
-      "startYear": 2011,
-      "endYear": 2011,
-      "categories": [
-        "real-world-harm",
-        "scandals-backlash"
-      ],
-      "shortDescription": "In October 2011 Reddit shut down r/jailbait, a community built around sexualized images of minors, after a CNN 'Keeping Them Honest' segment and an incident involving solicitation of illegal images — the platform's first major child-safety reckoning.",
-      "fullDescription": "For years Reddit hosted r/jailbait, a community devoted to sexually suggestive images of underage girls that, while widely condemned, was defended by administrators as legal speech. In late September 2011, CNN's Anderson Cooper devoted a 'Keeping Them Honest' segment on Anderson Cooper 360 to the community, opening with the warning that 'somebody, somewhere is looking at sexually suggestive images of your child.' Reddit's leadership initially defended the community; general manager Erik Martin argued that having to stomach occasional 'troll subreddits' was part of the price of free speech on an open platform.\n\nThe CNN coverage did not immediately remove the community. As the Daily Dot reported, the segment instead drove a surge of traffic — roughly 130,000 additional visitors and millions of extra page views over a single weekend, along with more than a thousand new subscribers. The community had on the order of tens of thousands of subscribers at its peak and had already been briefly shut down once earlier in 2011.\n\nThe decisive moment came when a user posted a provocative image of an underage girl and then claimed to possess nude photographs of her; other users requested those images via private message. The episode crossed from legally defensible content into apparent solicitation of child sexual abuse material. Reddit administrators closed r/jailbait on October 11, 2011, replacing it with a message stating the community had been shut down for 'threatening the structural integrity of the greater reddit community.'\n\nThe takedown was Reddit's first content ban driven by child-safety concerns rather than legal compulsion, and it set the template for later actions. It also exposed the limits of the platform's free-speech doctrine: administrators had defended the community until an incident made hosting it — legally, reputationally and morally — untenable. The same network of moderators, including the prolific 'ViolentAcrez,' would resurface a year later in the Gawker exposé and the r/creepshots controversy.",
-      "impact": "The r/jailbait ban was the first time Reddit removed a community over child-safety concerns, breaking the precedent that only illegal content would be touched. It began a slow, contested evolution of Reddit's content policy and previewed the recurring pattern in which the company acted only after mainstream-media exposure and a concrete harmful incident rather than proactively.",
-      "redditResponse": "Reddit initially defended r/jailbait on free-speech grounds through general manager Erik Martin, declining to remove it despite the CNN segment. Only after a user solicited illegal images did administrators shut the community down on October 11, 2011, citing threats to the 'structural integrity' of Reddit rather than acknowledging a broader policy failure — a framing that drew criticism for minimizing the child-safety dimension.",
-      "arcs": [
-        "child-safety-reckonings"
-      ],
-      "sources": [
-        {
-          "label": "Controversial Reddit communities — Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Controversial_Reddit_communities",
-          "type": "other",
-          "year": 2026
-        },
-        {
-          "label": "Reddit Shuts Down Controversial /r/jailbait Subreddit — WebProNews",
-          "url": "https://www.webpronews.com/reddit-shuts-down-controversial-rjailbait-subreddit/",
-          "type": "news",
-          "year": 2011
-        },
-        {
-          "label": "reddit 'Jailbait' Section Shut Down (Again) — International Business Times",
-          "url": "https://www.ibtimes.com/reddit-jailbait-section-shut-down-again-did-anderson-cooper-get-his-wish-322688",
-          "type": "news",
-          "year": 2011
-        },
-        {
-          "label": "Anderson Cooper's Reddit jailbait crusade backfires — The Daily Dot",
-          "url": "https://www.dailydot.com/unclick/anderson-cooper-reddit-jailbait-traffic/",
-          "type": "news",
-          "year": 2011
-        }
-      ],
-      "url": "https://redditwatch.org/issues/reddit-jailbait-2011-takedown-cnn-child-safety-reckoning",
-      "updatedAt": "2026-08-04"
-    },
-    {
       "slug": "r-jailbait-subreddit-scandal",
       "title": "The r/jailbait subreddit scandal",
       "date": "2008–2011",
@@ -15619,7 +15748,7 @@
         "moderation-power-abuse"
       ],
       "shortDescription": "For roughly three years Reddit hosted r/jailbait, a community trading sexualized images of underage girls, before public pressure forced its closure in October 2011.",
-      "fullDescription": "Created in 2008, r/jailbait became one of Reddit's most heavily trafficked communities by collecting suggestive and sexualized images of underage girls. Many of the pictures were lifted from social-media profiles without the subjects' knowledge or consent, then posted, rated, and commented upon by an audience of tens of thousands of subscribers. For years Reddit's administrators declined to remove the subreddit, treating it as legal so long as it stopped short of explicit child sexual abuse material, and framing the platform as one that did not editorialize its users' content.\n\nThe community was moderated by a user known as 'Violentacrez' — later revealed to be Michael Brutsch — who built and ran a large network of similarly themed subreddits. Within Reddit's culture of the period, r/jailbait was treated by some users as a totem of the site's commitment to unrestricted speech, even as critics warned that it normalized the sexualization of minors and provided cover for those seeking far worse material.\n\nNational scrutiny arrived on 29 September 2011, when CNN's Anderson Cooper devoted a segment of his 'Keeping Them Honest' feature on Anderson Cooper 360 to the subreddit, sharply criticizing Reddit for hosting it. The coverage produced an unintended effect: traffic to the community spiked, reportedly peaking at roughly 1.7 million views on the day of the broadcast and drawing thousands of new subscribers over the following weekend, as documented by the Daily Dot.\n\nThe breaking point came on 11 October 2011, when, according to multiple accounts, a user posted an image of an underage girl and then offered to share explicit images of her via private message, prompting numerous requests in reply. Reddit administrators closed r/jailbait shortly afterward, along with a cluster of related subreddits. The subreddit's creator and some users speculated that the closure was driven by the negative publicity rather than a change of principle.\n\nThe scandal sat at the intersection of free-expression absolutism and the protection of children, and it established a template that would recur on Reddit for years: enforcement arriving only after sustained external media pressure, rather than from proactive internal policy. It also set the stage directly for the 2012 unmasking of Violentacrez, since the same moderator who ran r/jailbait went on to run successor communities such as r/creepshots.",
+      "fullDescription": "Created in 2008, r/jailbait became one of Reddit's most heavily trafficked communities by collecting suggestive and sexualized images of underage girls. Many of the pictures were lifted from social-media profiles without the subjects' knowledge or consent, then posted, rated, and commented upon by an audience of tens of thousands of subscribers. For years Reddit's administrators declined to remove the subreddit, treating it as legal so long as it stopped short of explicit child sexual abuse material, and framing the platform as one that did not editorialize its users' content.\n\nThe community was moderated by a user known as 'Violentacrez' — later revealed to be Michael Brutsch — who built and ran a large network of similarly themed subreddits. Within Reddit's culture of the period, r/jailbait was treated by some users as a totem of the site's commitment to unrestricted speech, even as critics warned that it normalized the sexualization of minors and provided cover for those seeking far worse material.\n\nNational scrutiny arrived on 29 September 2011, when CNN's Anderson Cooper devoted a segment of his 'Keeping Them Honest' feature on Anderson Cooper 360 to the subreddit, sharply criticizing Reddit for hosting it and opening with the warning that 'somebody, somewhere is looking at sexually suggestive images of your child.' Reddit's leadership initially defended the community; general manager Erik Martin argued that having to stomach occasional 'troll subreddits' was part of the price of free speech on an open platform. The coverage produced an unintended effect: traffic to the community spiked, reportedly peaking at roughly 1.7 million views on the day of the broadcast and drawing thousands of new subscribers over the following weekend, as documented by the Daily Dot. The community had on the order of tens of thousands of subscribers at its peak and had already been briefly shut down once earlier in 2011.\n\nThe breaking point came on 11 October 2011, when, according to multiple accounts, a user posted an image of an underage girl and then offered to share explicit images of her via private message, prompting numerous requests in reply. Reddit administrators closed r/jailbait shortly afterward, on October 11, 2011, along with a cluster of related subreddits, replacing it with a message stating the community had been shut down for 'threatening the structural integrity of the greater reddit community.' The subreddit's creator and some users speculated that the closure was driven by the negative publicity rather than a change of principle.\n\nThe scandal sat at the intersection of free-expression absolutism and the protection of children, and it established a template that would recur on Reddit for years: enforcement arriving only after sustained external media pressure, rather than from proactive internal policy. It also set the stage directly for the 2012 unmasking of Violentacrez, since the same moderator who ran r/jailbait went on to run successor communities such as r/creepshots.",
       "impact": "The scandal became the defining early example of Reddit's reluctance to moderate harmful content, establishing a pattern in which external media pressure, rather than internal policy, drove enforcement. It directly foreshadowed the 2012 Violentacrez exposé, since the same moderator ran both r/jailbait and its successors. Reddit subsequently added explicit rules against sexualizing minors, but critics note the policy lagged the documented harm by years, and that the platform's initial response treated the legality of the content as the primary test rather than its potential for harm.",
       "redditResponse": "Reddit administrators initially defended the community on free-expression grounds, declining to remove it while it remained ostensibly legal. After the October 2011 incident they banned the subreddit and a network of related communities, and in 2012 updated the content policy to explicitly prohibit suggestive or sexual content featuring minors — a change Reddit has since cited as a turning point in its content-policy history.",
       "arcs": [
@@ -15649,10 +15778,22 @@
           "url": "https://en.wikipedia.org/wiki/Controversial_Reddit_communities",
           "type": "other",
           "year": 2011
+        },
+        {
+          "label": "Reddit Shuts Down Controversial /r/jailbait Subreddit — WebProNews",
+          "url": "https://www.webpronews.com/reddit-shuts-down-controversial-rjailbait-subreddit/",
+          "type": "news",
+          "year": 2011
+        },
+        {
+          "label": "reddit 'Jailbait' Section Shut Down (Again) — International Business Times",
+          "url": "https://www.ibtimes.com/reddit-jailbait-section-shut-down-again-did-anderson-cooper-get-his-wish-322688",
+          "type": "news",
+          "year": 2011
         }
       ],
       "url": "https://redditwatch.org/issues/r-jailbait-subreddit-scandal",
-      "updatedAt": "2026-08-04"
+      "updatedAt": "2026-10-20"
     },
     {
       "slug": "restoring-truthiness-colbert-rally-donation-2010",
