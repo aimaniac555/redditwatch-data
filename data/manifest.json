@@ -1,33 +1,33 @@
 {
   "aggregates.json": {
     "bytes": 3202,
-    "fetchedAt": "2026-10-26T06:41:03Z",
-    "sha256": "df6693f371b28fb79ced343b2167dff406ccbce85a719bc8dd71fff43db6f4fd",
+    "fetchedAt": "2026-11-02T06:41:04Z",
+    "sha256": "64bdac4552d0c27914197a48a377d366890c7ad51e1a3b11708da7e110e5c07c",
     "sourceUrl": "https://redditwatch.org/data/aggregates.json"
   },
   "banned-subreddits.csv": {
     "bytes": 36682,
-    "fetchedAt": "2026-10-26T06:41:03Z",
+    "fetchedAt": "2026-11-02T06:41:04Z",
     "rows": 206,
     "sha256": "0c6ab2c2fcd1d81a9f5f051fc2b55b5a4268494bf0fe4715893e5ab203314068",
     "sourceUrl": "https://redditwatch.org/data/banned-subreddits.csv"
   },
   "issues.csv": {
     "bytes": 483488,
-    "fetchedAt": "2026-10-26T06:41:03Z",
+    "fetchedAt": "2026-11-02T06:41:04Z",
     "rows": 348,
     "sha256": "ac96dccb24141cb23fbefc3773a71ba9003fe2d42615a04cb5ba7ca7aac4847f",
     "sourceUrl": "https://redditwatch.org/data/issues.csv"
   },
   "issues.json": {
     "bytes": 1988037,
-    "fetchedAt": "2026-10-26T06:41:03Z",
-    "sha256": "906fd5b5eddd6a2c6b82cce66b47d9b6ae687fe560e4e9b8d8efff784e8afc76",
+    "fetchedAt": "2026-11-02T06:41:04Z",
+    "sha256": "abaf2a6076d5a425a6094fca9bfabf687e137e47f2f96970b9da35d44625d0f9",
     "sourceUrl": "https://redditwatch.org/data/issues.json"
   },
   "sources.csv": {
     "bytes": 1302004,
-    "fetchedAt": "2026-10-26T06:41:03Z",
+    "fetchedAt": "2026-11-02T06:41:04Z",
     "rows": 3422,
     "sha256": "cba2d58f8a5faeab26f653b6829a52c9a6a1db15f8b9fc9f8132780ec174f891",
     "sourceUrl": "https://redditwatch.org/data/sources.csv"
