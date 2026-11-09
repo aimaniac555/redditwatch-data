@@ -1,9 +1,9 @@
 {
   "dataset": "issues",
-  "generatedAt": "2026-11-01T06:20:01.843Z",
+  "generatedAt": "2026-11-06T01:34:11.197Z",
   "license": "CC BY 4.0",
   "attribution": "Reddit Watch (redditwatch.org)",
-  "count": 349,
+  "count": 353,
   "issues": [
     {
       "slug": "reddit-spam-filter-internals-exposed-2026",
@@ -1592,6 +1592,89 @@
       "updatedAt": "2026-08-04"
     },
     {
+      "slug": "reddit-cares-message-weaponisation",
+      "title": "'Reddit Cares' Turned Against Users: A Self-Harm Safety Report Used as a Harassment Tool (2022–2025)",
+      "date": "2022–2025",
+      "year": 2025,
+      "startYear": 2022,
+      "endYear": 2025,
+      "categories": [
+        "moderation-power-abuse",
+        "real-world-harm",
+        "ongoing-2024-2026"
+      ],
+      "shortDescription": "Reddit's self-harm report, launched in March 2020 to send people crisis resources, was described by users and moderators in r/ModSupport threads as a way to troll people; those user reports of abuse date back to at least February 2022. In May 2024 Reddit apologised for a surge of 'Reddit Cares Resources' that were 'incorrectly sent to users' and suspended the group it said was spamming them; by 31 July 2025 the message had changed to a notification, which a Reddit administrator said carried added restrictions and rate limits.",
+      "fullDescription": "Reddit announced its self-harm reporting tool on 4 March 2020, in partnership with the Crisis Text Line. According to The Verge, starting 10 March, if a Reddit user flagged another user as potentially at risk, that user would receive a private message with suicide prevention resources and a recommendation to text CHAT to 741741. CNET reported that anyone on Reddit could flag a fellow user they thought might be struggling with self-harm or suicide. Reddit's help page describes the mechanism: a user reports the specific post or comment and selects 'Someone is considering suicide or serious self-harm,' after which Reddit says it will 'reach out (confidentially)' with resources. Reddit's own staff call the messages 'Reddit Cares Resources.'\n\nUser reports of abuse date back to at least February 2022, when users and moderators were describing the report as a harassment tool in r/ModSupport, the subreddit where moderators and administrators talk. On 1 February 2022 a user posted there that two such reports had reached their queue and 'it's just used to troll'; the thread title claimed the report was '99.99999% used to troll users.' On 6 February another user wrote: 'I get one of those reddit cares messages every so often. I never talk about wanting to commit suicide.' A Reddit administrator replied on 7 February that recipients 'can just reply STOP to the message and never see one again or they can block the account we use to send which is always /u/RedditCareResources.' One moderator replying in that thread wrote that, 'save for purportedly rate-limiting the notification,' Reddit had 'taken no action to rectify the problem,' and that reports of abuse were 'never replied to with an indication that they've been addressed.' On 29 March a moderator of r/SquaredCircle posted a guide for users in that community: block the sending account, or use the 'report the abuse' button in the message, while noting that 'not all messages get responses currently.' Know Your Meme describes the practice as reporting users one is arguing with so that Reddit sends them hotline links, and says it has been interpreted as harassment akin to telling someone they need mental health services or should harm themselves without directly using abusive language.\n\nOn 15 May 2024 moderators reported a sitewide surge. In a r/ModSupport thread, one user wrote that it was 'getting spammed sitewide' and suspected a bot reporting users at random; others described receiving the message after ordinary comments on unrelated topics. A Reddit administrator replied that teams were 'taking a deeper look at these reports on the backend to see if there may be a group that is misusing these features at scale,' and added that no action should be taken against a user who received the resources alone, directing anyone whose account had been caught in the spam filters to appeal. Later that day Reddit posted 'An update on recent misuse of Reddit Cares Resources.' It said the company had been 'made aware of a significant uptick in the amount of Reddit Cares Resources that were incorrectly sent to users,' apologised, and said: 'These resources should not be exploited, and we take abuse of this feature very seriously.' Reddit said it had 'identified the group that was spamming these resources maliciously to users,' that the team had been working for months to reduce such misuse but 'today's incident signaled that there was still a gap present,' and that it had suspended the group's accounts and was implementing fixes.\n\nBy 31 July 2025 the format had changed; the thread does not say when. On 31 July a moderator wrote in r/ModSupport that users falsely report moderators as suicidal or self-harming, and that the message had been updated so that the report-abuse route they had used before 'can no longer be done.' A Reddit administrator replied that 'when we made the decision to move this over to notifications we also took the time to strengthen restrictions and rate limits on how this report type is used,' that 'if you don't turn off the notifications from this account, you'll never receive more than one notification in a week every 28 days' (the wording as posted is unclear, and this entry does not restate it as a rule), and that further rate limits existed that could not be described publicly 'so we don't give bad actors any ideas.' The administrator also said blocking the account does not stop notifications, and that Reddit was turning off notifications for users who had previously blocked the account or replied STOP. Other users in the thread said they wanted the ability to report abuse of the message restored.\n\nCoverage of the abuse itself is mostly users' own reports and Reddit's acknowledgement in its May 2024 post. The sources for this entry are Reddit's own moderator-support threads and statements, two news reports (The Verge and CNET) that cover only the 2020 launch, and a Know Your Meme entry; searches run for this entry did not turn up a news or academic article on the abuse that could be fetched and cited. None of the sources counts how many messages were sent or how many were misuse, so the scale outside the May 2024 surge is not established. What the record does show is a safety feature that Reddit itself said was misused, that led Reddit to suspend a group and to add rate limits, and whose abuse-reporting path some moderators said they could no longer use after the 2025 change.",
+      "impact": "The report was built to put crisis resources in front of someone who might be in distress. Moderators' threads and Know Your Meme describe the same mechanism being used against people a reporter was arguing with, and Know Your Meme characterises it as harassment akin to telling someone they need mental health services or should harm themselves, without abusive language that ordinary rules catch. In May 2024 Reddit said the resources were 'incorrectly sent' in volume and referred to 'organized abuse' of them. The episode is an example of a safety tool becoming a harassment channel; the July 2025 thread shows moderators asking how to report abuse of the message after its format changed.",
+      "redditResponse": "Reddit's replies, as quoted above, have been to point recipients to ways to stop the messages (reply STOP, block the sending account, later turn off notifications), to promise investigation, to suspend a group it said was spamming the resources in May 2024 and apologise for the surge, and, according to an administrator's July 2025 reply, to move the report to notifications with stronger restrictions and rate limits. Reddit's help page now lists a path headed 'Report abuse of the report system.' Reddit has not, in the sources reviewed, published figures for misuse.",
+      "arcs": [],
+      "sources": [
+        {
+          "label": "The Verge — 'Reddit to launch new suicide prevention tools'",
+          "url": "https://www.theverge.com/2020/3/4/21164687/reddit-new-suicide-prevention-tools-crisis-text-line",
+          "type": "news",
+          "year": 2020
+        },
+        {
+          "label": "CNET — 'Reddit now lets you report users who might be at risk of self harm'",
+          "url": "https://www.cnet.com/health/reddit-now-lets-you-report-users-that-you-worry-might-self-harm/",
+          "type": "news",
+          "year": 2020
+        },
+        {
+          "label": "Reddit (r/ModSupport) — 'An update on recent misuse of Reddit Cares Resources'",
+          "url": "https://www.reddit.com/r/ModSupport/comments/1csrh1b/an_update_on_recent_misuse_of_reddit_cares/",
+          "type": "official",
+          "year": 2024
+        },
+        {
+          "label": "Reddit (r/ModSupport) — 'Influx of \"Reddit Cares\" messages to subreddit users - no report on comment(s)'",
+          "url": "https://www.reddit.com/r/ModSupport/comments/1csjl6n/influx_of_reddit_cares_messages_to_subreddit/",
+          "type": "other",
+          "year": 2024
+        },
+        {
+          "label": "Reddit (r/ModSupport) — 'Reddit Cares Abuse' (31 July 2025 thread)",
+          "url": "https://www.reddit.com/r/ModSupport/comments/1me6fyn/reddit_cares_abuse/",
+          "type": "other",
+          "year": 2025
+        },
+        {
+          "label": "Reddit (r/ModSupport) — 'The \"someone is considering self harm\" report is used mostly to harass people'",
+          "url": "https://www.reddit.com/r/ModSupport/comments/sm2z6u/the_someone_is_considering_self_harm_report_is/",
+          "type": "other",
+          "year": 2022
+        },
+        {
+          "label": "Reddit (r/ModSupport) — 'The \"Someone is considering suicide or serious self-harm\" report is 99.99999% used to troll users...'",
+          "url": "https://www.reddit.com/r/ModSupport/comments/si0k1m/the_someone_is_considering_suicide_or_serious/",
+          "type": "other",
+          "year": 2022
+        },
+        {
+          "label": "Reddit (r/SquaredCircle) — '[Meta] How to report potential RedditCares abuse'",
+          "url": "https://www.reddit.com/r/SquaredCircle/comments/tr11z7/meta_how_to_report_potential_redditcares_abuse/",
+          "type": "other",
+          "year": 2022
+        },
+        {
+          "label": "Know Your Meme — 'Reddit Cares Abuse'",
+          "url": "https://knowyourmeme.com/sensitive/memes/events/reddit-cares-abuse",
+          "type": "other",
+          "year": 2024
+        },
+        {
+          "label": "Reddit Help — 'Get support for yourself or others: Self-harm Resources'",
+          "url": "https://support.reddithelp.com/hc/en-us/articles/360043513931-Get-support-for-yourself-or-others-Self-harm-Resources",
+          "type": "official",
+          "year": 2026,
+          "archiveUrl": "https://web.archive.org/web/20260318062802/https://support.reddithelp.com/hc/en-us/articles/360043513931-Get-support-for-yourself-or-others-Self-harm-Resources"
+        }
+      ],
+      "url": "https://redditwatch.org/issues/reddit-cares-message-weaponisation",
+      "updatedAt": "2026-11-04"
+    },
+    {
       "slug": "reddit-x-link-bans-political-pressure-2025",
       "title": "50+ Subreddits Ban X Links Amid Claims Reddit Bowed to Political Pressure",
       "date": "January 2025",
@@ -2939,7 +3022,7 @@
         "policy-revolts",
         "security-data-breaches"
       ],
-      "shortDescription": "On 25 July 2025 Reddit began requiring UK users to verify their age with government ID or a face scan to view adult and other 'mature' content, triggering a backlash over privacy and over-blocking of support communities.",
+      "shortDescription": "From 14 July 2025 Reddit began requiring UK users to verify their age, via a selfie or government ID checked by the vendor Persona, before viewing certain mature content, ahead of the Online Safety Act's children's-safety duties coming into force on 25 July 2025; a backlash over privacy and over-blocking of support communities followed.",
       "fullDescription": "To comply with the UK's Online Safety Act 2023, Reddit introduced mandatory age verification for UK users in July 2025. Chief legal officer Ben Lee announced on r/RedditSafety that starting July 14 Reddit would begin collecting and verifying users' ages before showing certain mature content, ahead of the rules coming into force on 25 July. Verification ran through an outside firm, Persona, via an uploaded selfie or a photo of a government ID such as a passport. Reddit said it would not have access to the uploaded photo and would retain only a user's verification status and date of birth, and that Persona promised not to keep the picture longer than seven days.\n\nThe rollout drew immediate criticism for sweeping up communities far beyond pornography. The Electronic Frontier Foundation documented that subreddits dedicated to LGBTQ+ identity and support were placed behind the age wall, and that communities like r/periods, r/stopsmoking, and r/sexualassault were walled off to unverified users, alongside more absurd examples such as r/poker, r/vexillology, and r/worldwar2. Users reported bugs like being locked out or asked repeatedly for ID despite complying, and UK-based moderators reported difficulties viewing NSFW post submissions or vetting users' post history even when the material was entirely safe for work.\n\nPrivacy advocates warned that requiring identity documents to access a social platform creates a persistent link between a person's real identity and their online activity, concentrating sensitive data in third-party systems vulnerable to breach. EFF civil liberties director David Greene called the Act a \"real tragedy,\" saying UK users could no longer use the internet \"without having to provide their papers, as it were.\" The Electronic Frontier Foundation separately called the rollout an \"absurd, disastrous outcome\" for privacy, noting that even Reddit, a platform with a history of defending digital rights, was \"doomed to fail\" in trying to comply. Within days, users found the verification technology could be tricked: EFF reported that \"video game face filters and meme images\" fooled Persona's software, and PetaPixel and The Verge documented gamers using the photo mode of Death Stranding 2 to generate a realistic AI-rendered human face and bypass Reddit's and Discord's age checks in seconds. UK users responded by downloading VPNs in large numbers, and a UK Parliament petition calling for repeal of the Online Safety Act surpassed the 100,000-signature threshold for parliamentary consideration. The government told petitioners it was working with Ofcom to ensure services faced \"robust but proportionate regulation\"; the petition closed on 22 October 2025 with 550,136 signatures, and Parliament debated it on 15 December 2025.\n\nOn 24 February 2026 the Information Commissioner's Office fined Reddit £14.47m for unlawfully using children's personal information, over failures between 5 May 2018 and 8 July 2025 in which it processed under-13s' data without a lawful basis. The regulator said Reddit had relied on asking users to declare their age when opening an account, a technique it said was \"easy to bypass.\" \"It's concerning that a company the size of Reddit failed in its legal duty to protect the personal information of UK children,\" said Information Commissioner John Edwards.\n\nReddit called the ICO's insistence that it collect more private information on every UK user \"counterintuitive and at odds with our strong belief in our users' online privacy and safety\" and said it intended to appeal. Social media analyst Matt Navarra called the combined actions the UK's \"two regulator pincer movement coming into force,\" a turning point in how Reddit was seen and scrutinised by regulators.",
       "impact": "Reddit became one of the most visible early test cases of the Online Safety Act, normalising ID-based age gates on a mainstream platform and fuelling a national debate over digital privacy, VPN use, and over-blocking of support communities — a backlash that escalated into the ICO's £14.47m fine in February 2026.",
       "redditResponse": "Reddit implemented third-party age verification via vendor Persona, stating it would not retain ID images and would store only verification status and birth date. Chief legal officer Ben Lee said Reddit continued to advocate for approaches that do not require platforms to ask for IDs, and after the February 2026 ICO fine the company defended its commitment to user privacy and said it intended to appeal the decision.",
@@ -2988,10 +3071,22 @@
           "url": "https://petapixel.com/2025/07/28/people-are-using-a-video-game-photo-mode-to-bypass-the-uks-online-safety-act/",
           "type": "news",
           "year": 2025
+        },
+        {
+          "label": "legislation.gov.uk — Online Safety Act 2023",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
+          "type": "official",
+          "year": 2023
+        },
+        {
+          "label": "GOV.UK — Online Safety Act: explainer",
+          "url": "https://www.gov.uk/government/publications/online-safety-act-explainer/online-safety-act-explainer",
+          "type": "official",
+          "year": 2025
         }
       ],
       "url": "https://redditwatch.org/issues/uk-online-safety-act-age-verification-2025",
-      "updatedAt": "2026-09-28"
+      "updatedAt": "2026-11-04"
     },
     {
       "slug": "mangione-uhc-ceo-content-crackdown-2024",
@@ -3139,6 +3234,123 @@
       ],
       "url": "https://redditwatch.org/issues/reddit-brand-safety-ad-adjacency-controversy-2024-2025",
       "updatedAt": "2026-08-30"
+    },
+    {
+      "slug": "reddit-reports-vs-actions-transparency-data",
+      "title": "Reports Filed vs. Actions Taken: What Reddit's Own Transparency Reports Say About User Reports and Appeals (2018-2025)",
+      "date": "2018–2025",
+      "year": 2025,
+      "startYear": 2018,
+      "endYear": 2025,
+      "categories": [
+        "moderation-power-abuse",
+        "ongoing-2024-2026"
+      ],
+      "shortDescription": "Reddit's transparency reports state the share of user reports that ended in an admin removal (13.2% in 2019, 3.59% in 2020, 6.9% in the second half of 2025) and the number of appeals of admin sanctions. The report text gives no response times and no harassment-specific outcomes for user reports, but the 2024 and 2025 per-rule charts do break removals out by rule, including Harassment.",
+      "fullDescription": "Reddit's own transparency reports publish figures on what happens to the reports users file. The 2018 report described itself as reporting such figures for the first time: 'For the first time, we are reporting some baseline numbers regarding takedowns resulting from Content Policy violations.' It gave 'Number of Potential Content Policy Violations Reported Directly to Reddit: 221,116' and said: 'Although we receive a high volume of Content Policy violation reports, most are not “actionable,” meaning a violation has not actually occurred.' The page text introduces the share of actionable reports with the line 'The following represents the % of Actionable reports:' but no figure follows it in the text.\n\nThe later reports give a count and a percentage, with wording that changes. The 2019 report counted 793,863 user reports, of which '13.2% of reports resulted in action being taken by Admins.' The 2020 report counted 28,243,095 reports and 3.59% actioned. The count in consecutive reports moved from 793,863 to 28,243,095 and the user-reports section of neither report explains the change or mentions the other year's count, so the 2019 and 2020 percentages are not shown here as a trend and should not be read as one. The 2021 report counted 31,333,033 and 6%; 2022 counted 32,204,886 (posts, comments and private messages, with chats excluded) and 7.7%. From 2023 the reports are half-yearly, and the figures are: 15,611,260 reports and 9.9% in the first half, 14,406,398 and 12.1% in the second. The first half of 2024 counted 16,189,689 reports and 11%, and the second half 16,070,307 and 9.3%. For the first and second halves of 2025 the page text gives no count at all, only that 6.6% and 6.9% of user reports 'were found to be actionable, resulting in removal.' Reddit's explanation of the remainder is that reports can be duplicates, already actioned or about content that did not break its rules, with the 2024 report adding that there are 'many reasons we may not action a user report.' Reddit flags one break in the user-report series itself: the first-half 2024 report said of its new chat-inclusive numbers that they 'can’t be compared against the last half as we are newly including chat messages in the data.' (TechCrunch's February 2021 coverage of the 2020 report made a similar caution about removal counts, not user reports: Reddit had updated its hateful-content policy, so 'the numbers in this report are new and can’t always be directly compared to those from last year.')\n\nAppeals are reported as well, but what is counted changes from report to report, so the counts are not one continuous series. The 2018 report said Reddit administrators received 44,416 appeal requests (of actions against an account or an entire subreddit) and granted 12,881 (29%); 2019 had 54,143 appeals with 10,402 (19%) granted; 2020 had 42,517 with 16,134 (37.95%) granted; 2021 had 79,009 with 19.65% granted; and 2022 had 223,125 appeals of account-level sanctions with 14.5% granted. Reddit said the 2022 figure was a 182% increase on 2021 that was 'largely driven by spam-related appeals,' and that its reversal rate fell 'due to the low actionability of these appeals.' In 2023 Reddit reported account-sanction reversal rates of 14% (118,073 appeals) in the first half and 12.5% (149,858 appeals) in the second, saying that after a native appeal flow launched in September 2023 the appeal rate of account-level sanctions rose to 1.88%. From 2024 the reports separate content-level from account-level appeals: 162,478 and 245,340 in the first half of 2024 (success averaging around 20.8%), 293,331 and 298,388 in the second half (around 18.6%), 426,527 and 438,983 in the first half of 2025 ('on average, 38.7% of appeals were successful'), and 481,416 and 499,515 in the second half of 2025. For that last period the text gives no granted share, only 'a 66.6% decrease in granted appeals.' Over the same years admins reported handing out 821,332 warnings and 4,410,615 temporary and permanent bans in the first half of 2024, 798,681 and 4,101,197 in the second half, 1,055,711 and 2,613,473 in the first half of 2025, and 1,097,979 warnings and 3,181,420 bans in the second half of 2025.\n\nA separate set of figures comes from Reddit's 2025 Digital Services Act package, for the service Reddit Netherlands B.V. and the period 2025-01-01 to 2025-12-31. It records 73,241 complaints to the internal complaints mechanism, with 39,097 decisions upheld and 34,173 reversed; those two rows add up to 73,270, which is 29 more than the stated total, and the file does not explain the difference (its 'partially reversed' row is blank). It records 395 complaints about a decision not to act on an Article 16 notice, of which 373 were upheld and 22 reversed. It also records 35 disputes sent to out-of-court dispute settlement bodies, with 29 decisions upheld and 6 reversed; a separate row adds that 20 disputes had no decision from the body during the period, and since 29 plus 6 already equals 35 the rows do not form a simple breakdown, so no outcome rate is calculated here. It lists 13,630 notices in total with a 'Median time to take action' of 43.66; no unit is stated beside the value. The European Commission summarises the legal duty behind these tables: 'Platforms must respond to your reports and offer options to appeal their decisions.'\n\nThe published figures leave gaps. The 2025 page texts give no count of reports, and the page text of the reports states no harassment-specific outcome for user reports. The H2 2025 report says its charts are 'broken out by Reddit Rules violation, volume of user reports or automated flags, and actionability rate,' and Reddit's per-rule charts do include a Harassment row, but the values sit in chart images, not in the page text. Read from Reddit's chart image 'Posts & comments removed by Reddit Rules violation (July - December 2024),' the Harassment row shows 102,950 removals, 44.1% flagged by Reddit automation and 55.9% from user reports, with an 'actionability' figure of 0.8%. Read from the equivalent chart image for July - December 2025, it shows 216,999 removals, 85.5% flagged by automation and 14.5% from user reports, with actionability of 1.8%. The chart legend defines actionability as 'reported/flagged vs. removed,' so it mixes automated flags with user reports and is not a harassment-specific action rate for user reports alone; the charts also cover posts and comments only, not the private messages and chats counted in the overall report totals. The one harassment figure in the H2 2025 text concerns automation: Reddit 'expanded our automated systems to support enforcement against hate and harassment, which led to significant increases (+200%) in related actions.' None of the report texts gives a response time; the DSA file does, with 338 notices under its cyber harassment keyword and a median of 41.11, but only for EU notices and again with no unit stated. Outside research is qualitative. Tabassum and colleagues analysed 115 hate and harassment-related threads from r/ModSupport and r/modhelp for USENIX Security 2024 and reported moderators saying that feedback on reported users who were banned typically carried 'only boilerplate with no details about what action was taken,' that 'mass (false) reporting' fills mod queues, and that the appeal form 'requires an explanation of why it is an error.' Those are moderators' accounts, not measured rates. Engadget, covering the 2022 report in March 2023, wrote that 'Reddit's transparency reports go beyond what most social media companies offer, providing copious data on content moderation and global legal requests.' The figures discussed here are charted year by year on the site's /transparency-reports dashboard.",
+      "impact": "Under Reddit's own accounting, most user reports do not end in a removal: the stated share was 13.2% in 2019, 3.59% in 2020 and 6.9% in the second half of 2025, though the 2019 and 2020 figures rest on report counts (793,863 and 28,243,095) that the reports do not reconcile and are not comparable. The 2019 to 2021 reports lump the remainder together as duplicates, already actioned, or not violating Reddit's rules, so the text does not say how many reports were rejected as non-violating. Because the reports change what is counted (chats added in 2024, account-level and content-level appeals counted differently from 2022 and late 2023, different wording of the percentage), year-to-year comparisons need the caveats Reddit itself states; the 2018 appeal count (44,416) and the 2025 half-year counts of content-level and account-level appeals are not like-for-like. Moderators quoted in an academic analysis of their support forums describe opaque outcomes for the reports they file. The report text does not say how reports about harassment specifically are handled or how long they take, but Reddit's per-rule charts do show Harassment removals and the split between automated flags and user reports (read from the chart images: 55.9% user reports in the second half of 2024, 14.5% in the second half of 2025); those percentages describe the source of removals, not how many harassment reports users filed or how many were actioned.",
+      "redditResponse": "Reddit says that reports may go unactioned because they are duplicates or because 'upon review, the content was deemed non-violating,' and in the second half of 2023 said it believed a rise in actionability 'reflects an improvement in the clarity of our policies as well as our report processes.' For the decrease in granted appeals in the second half of 2025 it said 'appeals are always human-reviewed, so a decrease in granted appeals indicates our automated tools are making the right call more often.' It publishes the half-yearly reports, including per-rule charts of removals (with Harassment as one rule) and, for 2025, a Digital Services Act package of CSV tables that includes median times, complaint outcomes and out-of-court disputes.",
+      "arcs": [],
+      "sources": [
+        {
+          "label": "Reddit — Transparency Report 2018 (user reports, appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-2018",
+          "type": "official",
+          "year": 2018
+        },
+        {
+          "label": "Reddit — Transparency Report 2019 (user reports, appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-2019",
+          "type": "official",
+          "year": 2019
+        },
+        {
+          "label": "Reddit — Transparency Report 2020 (user reports, appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-2020",
+          "type": "official",
+          "year": 2020
+        },
+        {
+          "label": "Reddit — Transparency Report 2021 (user reports, appeals, mod appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-2021-2",
+          "type": "official",
+          "year": 2021
+        },
+        {
+          "label": "Reddit — Transparency Report 2022 (user reports, appeals)",
+          "url": "https://redditinc.com/policies/2022-transparency-report",
+          "type": "official",
+          "year": 2022
+        },
+        {
+          "label": "Reddit — Transparency Report: January to June 2023",
+          "url": "https://redditinc.com/policies/2023-h1-transparency-report",
+          "type": "official",
+          "year": 2023
+        },
+        {
+          "label": "Reddit — Transparency Report: July to December 2023",
+          "url": "https://redditinc.com/policies/transparency-report-july-to-december-2023",
+          "type": "official",
+          "year": 2023
+        },
+        {
+          "label": "Reddit — Transparency Report: January to June 2024",
+          "url": "https://redditinc.com/policies/transparency-report-january-to-june-2024",
+          "type": "official",
+          "year": 2024
+        },
+        {
+          "label": "Reddit — Transparency Report: July to December 2024",
+          "url": "https://redditinc.com/policies/transparency-report-july-to-december-2024",
+          "type": "official",
+          "year": 2024
+        },
+        {
+          "label": "Reddit — Transparency Report: January to June 2025",
+          "url": "https://redditinc.com/policies/transparency-report-january-to-june-2025-reddit",
+          "type": "official",
+          "year": 2025
+        },
+        {
+          "label": "Reddit — Transparency Report: July to December 2025",
+          "url": "https://redditinc.com/policies/transparency-report-july-to-december-2025-reddit",
+          "type": "official",
+          "year": 2025
+        },
+        {
+          "label": "Reddit Netherlands B.V. — 2025 EU Digital Services Act transparency report (ZIP of CSV tables: internal complaints, notices, out-of-court disputes)",
+          "url": "https://redditinc.com/hubfs/Reddit%20Inc/Content/Transparency%20Reports/dsa_transparency_report_reddit_2025.zip?hsLang=en",
+          "type": "official",
+          "year": 2025
+        },
+        {
+          "label": "European Commission — The Digital Services Act (rights to flag content and to appeal moderation decisions)",
+          "url": "https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/europe-fit-digital-age/digital-services-act_en",
+          "type": "official",
+          "year": 2025
+        },
+        {
+          "label": "Tabassum, Mackey, Schuett and Lerner — 'Investigating Moderation Challenges to Combating Hate and Harassment: The Case of Mod-Admin Power Dynamics and Feature Misuse on Reddit' (USENIX Security 2024)",
+          "url": "https://www.usenix.org/system/files/usenixsecurity24-tabassum.pdf",
+          "type": "academic",
+          "year": 2024
+        },
+        {
+          "label": "TechCrunch — 'Reddit’s transparency report shows battle against spam but relatively few government requests' (16 February 2021)",
+          "url": "https://techcrunch.com/2021/02/16/reddits-transparency-report-shows-a-big-spam-problem-and-relatively-few-government-requests/",
+          "type": "news",
+          "year": 2021
+        },
+        {
+          "label": "Engadget — 'Reddit says it's banning more people than ever in big transparency push' (30 March 2023)",
+          "url": "https://www.engadget.com/reddit-says-its-banning-more-people-than-ever-in-big-transparency-push-090044914.html",
+          "type": "news",
+          "year": 2023
+        }
+      ],
+      "url": "https://redditwatch.org/issues/reddit-reports-vs-actions-transparency-data",
+      "updatedAt": "2026-11-04"
     },
     {
       "slug": "huffman-insider-stock-sales-2025",
@@ -4193,6 +4405,87 @@
       ],
       "url": "https://redditwatch.org/issues/radev-v-gill-roaring-kitty-pump-and-dump-suit-2024",
       "updatedAt": "2026-08-04"
+    },
+    {
+      "slug": "reddit-account-suspension-errors-and-appeals",
+      "title": "Reddit Account Suspensions and Appeals: Reversal Rates, One Acknowledged Error and Moderators' False-Report Claims (2019–2024)",
+      "date": "2019–2024",
+      "year": 2024,
+      "startYear": 2019,
+      "endYear": 2024,
+      "categories": [
+        "moderation-power-abuse",
+        "ongoing-2024-2026"
+      ],
+      "shortDescription": "Reddit's transparency reports count hundreds of thousands of appeals against its sanctions each year, with reversal rates Reddit reports between roughly 12.5% and 38% depending on year and report scope. Reddit acknowledged one automated rule that incorrectly suspended a moderator; press reports and moderators describe other suspensions that were reversed or went unanswered, and moderators describe false-report campaigns, though a reversal does not by itself show the first decision was an error.",
+      "fullDescription": "Reddit's transparency reports describe an appeals process in which sanctions can be challenged and 'are evaluated by Reddit admins, and are either granted (resulting in the reinstatement of the account/content) or denied.' The figures Reddit publishes show how often appeals succeed. For 2020, Reddit said admins received 42,517 appeals across content, accounts and communities, of which 16,134 (37.95%) were granted. For 2021 it reported 79,009 appeals, 19.65% granted. In the second half of 2023 it reported 149,858 appeals of account-level sanctions, noting that in September 2023 it 'made improvements to user appeal options and launched a native appeal flow in the Reddit mobile app,' after which the appeal rate rose to 1.88% of account-level sanctions while the reversal rate edged down to 12.5%. In the first half of 2024 it reported 162,478 appeals of content-level and 245,340 of account-level sanctions, with a success rate averaging around 20.8%; in the second half it reported 293,331 and 298,388 and a combined rate of around 18.6%. The reports' scope changes from year to year (the earlier ones pool content, account and community actions; later ones separate them), so the numbers are not a clean time series, and the figures do not say why individual sanctions were reversed. A reversal is not by itself proof that the first decision was wrong.\n\nBeyond the aggregate, a handful of episodes are documented. On 9 January 2019, BleepingComputer reported that accounts of some Reddit users had been 'locked out or suspended due to irregular behavior that could suggest unauthorized access.' It called the lock a 'precautionary measure,' gave a credential stuffing attack as the suspected cause, said Reddit's security team planned to let affected users reset their passwords, and quoted a Reddit administrator referring to 'a large group of accounts'; it also noted that some users doubted the explanation, saying their credentials were unique and strong. These precautionary locks are covered in the entry 'Reddit 2019 Account Lockouts and Forced Resets Over Credential Stuffing.' BleepingComputer also reported that one user stated he had first been given a note that his account had been permanently suspended for breaking the rules, before the password notification arrived, and that he claimed he had done nothing wrong; the article does not say whether that note was part of the lock. In March 2021 a Reddit administrator wrote that an automated moderation rule set up after an employee was doxxed 'was too broad, and this week it incorrectly suspended a moderator who posted content that included personal information,' adding: 'we reinstated the moderator the same day.' That episode is covered in the entry 'The Aimee Challenor hiring backlash.' In May 2021 a moderator of a small subreddit wrote in r/ModSupport that a member's account had been suspended since about late February or early March, which the moderator attributed to the account's frequent VPN use, and that repeated appeals through the appeals form and the standard reports flow had received no response. A Reddit administrator replied on 30 May that the matter 'has been re-escalated to our safety teams,' and added that moderators can modmail the administrators to review an action they feel was incorrect. That the suspension was a mistake, and that appeals had gone unanswered, is the moderator's account.\n\nModerators have also described the report system being used against them. TIME's January 2022 investigation, which rests on moderators' accounts, wrote that 'one of the most common tactics is for zealous users to band together and report moderators for invented reasons in an effort to get them suspended or banned by unsuspecting admins,' and said one moderator of r/AgainstHateSubreddits says such tactics have led to his suspension at least seven times. In June 2023, during the moderator protests against Reddit, The Verge reported that moderators who had marked their subreddits not safe for work had been suspended by Reddit and that some were then reinstated; a moderator of r/MildlyInteresting told The Verge that the entire mod team had been reinstated by a different administrator than the one who removed them, and that the moderator's 7-day suspension had been reversed too. Reddit's spokesperson said that marking a community NSFW incorrectly violated the Content Policy and the Moderator Code of Conduct, and, asked to confirm the reinstatement, said: 'I'm not going to set a precedent of confirming with The Verge every action we do or don't take.' The removals and the reinstatements are covered in the entry 'Reddit's Post-Blackout Crackdown: Mod Removals, the Code of Conduct, and the NSFW Malicious-Compliance War'; a reinstatement is a reported reversal, not a finding that the removals were wrong.\n\nThe pattern the sources support is narrower than a claim that Reddit suspends innocent people at scale. What they show is that Reddit runs a large appeals system whose reported reversal rates have ranged from about an eighth to nearly two fifths of appeals; that Reddit has acknowledged at least one automated rule that wrongly suspended a moderator; that BleepingComputer reported the 2019 account locks as a precautionary measure while one user stated he had first been sent a note that his account was permanently suspended for breaking the rules; that a moderator says coordinated false reporting has led to repeated suspensions; and that one moderator said appeals went unanswered until an administrator re-escalated the case. None of the sources gives the number of suspensions that were mistaken.",
+      "impact": "A suspension removes a person's account, history and, for moderators, their standing in the communities they run. Reddit's published reversal rates mean that a substantial share of appeals succeed, so appeals do change outcomes, and the same reports show the volume involved: in 2024, more than 540,000 appeals of account-level sanctions across the two halves combined. Moderators who describe false-report campaigns say the tactic works because the reports reach administrators who may act without full context; if accurate, that turns a safety reporting channel into a means of silencing the people who enforce community rules.",
+      "redditResponse": "Reddit says sanctions can be appealed and are reviewed by administrators, that removed users are notified of the reason and given appeal instructions (first-half 2024 report), and that in September 2023 it added a native appeal flow in its mobile app. After the 2019 account locks, BleepingComputer reported that Reddit's security team said affected users would be able to reset their passwords. In March 2021 it reinstated the suspended moderator the same day and said it was continuing to review the situation so as to protect users and employees 'without mistakenly taking action on non-violating content.' In May 2021 an administrator told a moderator that a suspended member's appeal had been re-escalated to the safety teams and that moderators can modmail administrators about actions they believe were incorrect. In June 2023 its spokesperson said that incorrectly marking a community NSFW violates the Content Policy and Moderator Code of Conduct, and declined to confirm reinstatements.",
+      "arcs": [],
+      "sources": [
+        {
+          "label": "Reddit — 'Transparency Report 2020' (Appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-2020",
+          "type": "official",
+          "year": 2020
+        },
+        {
+          "label": "Reddit — 'Transparency Report 2021' (Appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-2021",
+          "type": "official",
+          "year": 2021
+        },
+        {
+          "label": "Reddit — 'Transparency Report: July to December 2023' (Appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-july-to-december-2023",
+          "type": "official",
+          "year": 2023
+        },
+        {
+          "label": "Reddit — 'Transparency Report: January to June 2024' (Appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-january-to-june-2024",
+          "type": "official",
+          "year": 2024
+        },
+        {
+          "label": "Reddit — 'Transparency Report: July to December 2024' (Appeals)",
+          "url": "https://redditinc.com/policies/transparency-report-july-to-december-2024",
+          "type": "official",
+          "year": 2024
+        },
+        {
+          "label": "BleepingComputer — 'Reddit Users Locked Out of Their Accounts for Unusual Activity'",
+          "url": "https://www.bleepingcomputer.com/news/security/reddit-users-locked-out-of-their-accounts-for-unusual-activity/",
+          "type": "news",
+          "year": 2019
+        },
+        {
+          "label": "Reddit (r/ModSupport) — 'A clarification on actioning and employee names'",
+          "url": "https://www.reddit.com/r/ModSupport/comments/mbqgx2/a_clarification_on_actioning_and_employee_names/",
+          "type": "official",
+          "year": 2021
+        },
+        {
+          "label": "TIME — 'Reddit Allows Hate Speech to Flourish in Its Global Forums, Moderators Say'",
+          "url": "https://time.com/6121915/reddit-international-hate-speech/",
+          "type": "news",
+          "year": 2022
+        },
+        {
+          "label": "The Verge — 'Reddit removed moderators behind the latest protests before restoring a few of them'",
+          "url": "https://www.theverge.com/2023/6/20/23767848/reddit-blackout-api-protest-moderators-suspended-nsfw",
+          "type": "news",
+          "year": 2023
+        },
+        {
+          "label": "Reddit (r/ModSupport) — 'Anti-Evil Operations appears dysfunctional at this point with its trigger happy ban script' (May 2021)",
+          "url": "https://www.reddit.com/r/ModSupport/comments/nnh719/antievil_operations_appears_dysfunctional_at_this/",
+          "type": "other",
+          "year": 2021
+        }
+      ],
+      "url": "https://redditwatch.org/issues/reddit-account-suspension-errors-and-appeals",
+      "updatedAt": "2026-11-04"
     },
     {
       "slug": "reddit-2024-block-search-engines-except-google",
@@ -6905,6 +7198,87 @@
       ],
       "url": "https://redditwatch.org/issues/reddit-russia-disinformation-quarantine-2022",
       "updatedAt": "2026-08-04"
+    },
+    {
+      "slug": "reddit-harassment-reports-enforcement-gaps",
+      "title": "Reddit's Harassment-Enforcement Gaps: What Reddit and Moderators Have Said (2015–2022)",
+      "date": "2015–2022",
+      "year": 2022,
+      "startYear": 2015,
+      "endYear": 2022,
+      "categories": [
+        "moderation-power-abuse",
+        "real-world-harm"
+      ],
+      "shortDescription": "Reddit's own 30 September 2019 policy post said that, under its earlier rules, 'too often, instances of harassment and bullying, even egregious ones, were left unactioned.' Moderators later told The Atlantic and TIME that their messages and reports to Reddit's administrators went unanswered or drew automated replies saying the content did not violate Reddit's policy, and the Los Angeles Times reported that a racist-joke subreddit was quarantined in 2015 but not banned until 2020.",
+      "fullDescription": "On 14 May 2015 Reddit, then led by interim CEO Ellen Pao, announced an anti-harassment policy and a way to report harassment to the company. The BBC reported that users who believed they were being bullied would be able to email Reddit and report it, and Slate reported that users could report problematic private messages, posts and comments through Reddit's internal messaging system or at contact@reddit.com. The policy defined harassment as 'systematic and/or continued actions to torment or demean someone' in a way that would make a reasonable person conclude that Reddit was not a safe platform, or fear for their safety. Slate observed that the announcement said nothing about how Reddit would approach or deal with the submissions, and that a Reddit representative, asked how complaints would be evaluated, referred the writer back to the announcement.\n\nOn 30 September 2019 Reddit rewrote that rule and, in doing so, described the gap in its own words. In a post to r/announcements, a Reddit administrator said the old policy required behaviour to be 'continued' and/or 'systematic' and set 'a high bar of users fearing for their real-world safety to qualify, which we think is an incorrect calibration.' The post continued: 'All these things meant that too often, instances of harassment and bullying, even egregious ones, were left unactioned.' It added: 'Where previously, we required the harassment victim to make the report to us directly, we'll now be investigating reports from bystanders as well.' The post said machine-learning tools would help sort and prioritise reports, and that response times had 'improved significantly since the start of the year.' The Verge described the change as broadening the definition of threats, harassment and bullying, and noted that it appeared to have resulted in several subreddits being banned, including r/Braincels. Mashable remarked that it was 'pretty incredible' that Reddit had not already been looking into third-party reports of harassment. The Verge also recorded a user's objection that false anti-harassment reports could be used by trolls to drive somebody offline.\n\nModerators described years of requests that, in their accounts, went unanswered. In a June 2020 Atlantic report on an open letter to CEO Steve Huffman urging Reddit to take racism more seriously, a moderator of r/blackladies said her subreddit was heavily brigaded by another subreddit: 'We sent countless messages to the admins asking for help, over and over again.' Her team then wrote an open letter titled 'We have a racist user problem and Reddit won't take action,' signed by dozens of subreddits. 'We heard nothing,' she said. A Reddit spokesperson told the Atlantic that the company was aware of that letter but declined to comment on it, citing the fact that the company was under different leadership at the time. The Los Angeles Times reported in July 2020 that r/BlackFathers, which a Black People Twitter moderator described to the paper as built as 'one big racist joke,' had been quarantined in 2015 but was not banned until weeks before the article. Asked about prolonged inaction on such subreddits, Reddit pointed to a statement by Huffman.\n\nA January 2022 TIME investigation, drawing on 19 moderators of non-English and international communities, described a similar pattern, including an automated reply telling a r/Portugal moderator that the reported content did not violate Reddit's policy. TIME added that when that moderator then wrote to Reddit's administrators an admin did write back, 'a rare occurrence in itself,' saying: 'I think some things may be getting lost in the translations here but am happy to take another look.' The investigation, the moderators' accounts, Reddit's replies and the March 2022 ban of r/Chodi are covered in the separate entry 'TIME Investigation: Reddit's Failure to Police Non-English Hate Speech' and are not retold here.\n\nThe record is uneven. The clearest evidence is Reddit's own 2019 admission. The 2020 and 2022 accounts rest on what moderators told reporters, and none of the sources reviewed for this entry gives a count of reports received, ignored or actioned, so the size of the gap cannot be stated. On the tooling side, The Register reported in March 2024 that Reddit was rolling out an optional Harassment Filter, powered by a large language model, that sends posts and comments likely to be considered harassing into a 'potential harassment' tag in the moderation queue for moderators to review.",
+      "impact": "Harassment reports are the route by which people on Reddit escalate abuse that volunteer moderators cannot or will not handle. By Reddit's own 2019 account, until then the victim had to file the report and the rule's wording left egregious cases unactioned. Moderators quoted by the Atlantic, the Los Angeles Times and TIME describe racist harassment, doxxing and threats aimed at themselves, and moderators quoted by the Atlantic and TIME say their messages and reports to administrators went unanswered or were closed with an automated reply saying the content did not violate policy. The accounts matter because they locate enforcement gaps inside the reporting channel itself, not only in what Reddit chose to ban.",
+      "redditResponse": "Reddit created the harassment policy and reporting route in May 2015 and, on 30 September 2019, broadened the rule, said it would investigate bystander reports and said machine-learning tools would help prioritise reports. In 2020 a spokesperson told the Atlantic it was aware of the earlier moderators' open letter but declined to comment, citing different leadership, and said a request for more paid community managers was under discussion with no specific timeline. Reddit's 2022 statements to TIME are summarised in the separate entry on that investigation; TIME also reported that an administrator wrote back to the r/Portugal moderator, saying they were 'happy to take another look.' According to The Register, in March 2024 it was rolling out an optional LLM-powered Harassment Filter for moderators.",
+      "arcs": [],
+      "sources": [
+        {
+          "label": "Reddit (r/announcements) — 'Changes to Our Policy Against Bullying and Harassment'",
+          "url": "https://www.reddit.com/r/announcements/comments/dbf9nj/changes_to_our_policy_against_bullying_and/",
+          "type": "official",
+          "year": 2019
+        },
+        {
+          "label": "The Verge — 'Reddit has broadened its anti-harassment rules and banned a major incel forum'",
+          "url": "https://www.theverge.com/2019/9/30/20891920/reddit-harassment-bullying-threats-new-policy-change-rules-subreddits",
+          "type": "news",
+          "year": 2019
+        },
+        {
+          "label": "Mashable — 'Reddit changes its harassment policy and bans major incel community'",
+          "url": "https://mashable.com/article/reddit-harassment-braincels",
+          "type": "news",
+          "year": 2019
+        },
+        {
+          "label": "The Atlantic — 'Reddit Is Finally Facing Its Legacy of Racism'",
+          "url": "https://www.theatlantic.com/technology/archive/2020/06/reddit-racism-open-letter/612958/",
+          "type": "news",
+          "year": 2020
+        },
+        {
+          "label": "Los Angeles Times — 'Reddit moderators spent years asking for help fighting hate. The company may finally be listening'",
+          "url": "https://www.latimes.com/business/technology/story/2020-07-08/reddit-hate-harassment-moderators-gain-ground",
+          "type": "news",
+          "year": 2020
+        },
+        {
+          "label": "TIME — 'Reddit Allows Hate Speech to Flourish in Its Global Forums, Moderators Say'",
+          "url": "https://time.com/6121915/reddit-international-hate-speech/",
+          "type": "news",
+          "year": 2022
+        },
+        {
+          "label": "TIME — 'Reddit Tamps Down on Hate Speech, Misinformation in 2 Forums'",
+          "url": "https://time.com/6160519/reddit-international-hate-speech-ban/",
+          "type": "news",
+          "year": 2022
+        },
+        {
+          "label": "BBC News — 'Reddit, under Ellen Pao, launches harassment crackdown'",
+          "url": "https://www.bbc.com/news/technology-32749408",
+          "type": "news",
+          "year": 2015
+        },
+        {
+          "label": "Slate — 'Reddit Decides It Might Be Time to Crack Down on Harassment'",
+          "url": "https://slate.com/technology/2015/05/reddit-says-users-can-now-report-harassment-in-an-attempt-to-reduce-it.html",
+          "type": "news",
+          "year": 2015
+        },
+        {
+          "label": "The Register — 'Reddit moderators getting an assist from a new LLM tool'",
+          "url": "https://www.theregister.com/2024/03/07/reddit_introduces_aipowered_harassment_filter/",
+          "type": "news",
+          "year": 2024
+        }
+      ],
+      "url": "https://redditwatch.org/issues/reddit-harassment-reports-enforcement-gaps",
+      "updatedAt": "2026-11-04"
     },
     {
       "slug": "reddit-csam-jailbait-and-ongoing-child-safety-failures",
