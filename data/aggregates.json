@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T22:55:13.075Z",
+  "generatedAt": "2026-12-13T21:16:13.683Z",
   "license": "CC BY 4.0",
   "attribution": "Reddit Watch (redditwatch.org)",
   "totals": {
-    "issues": 356,
+    "issues": 358,
     "bannedSubreddits": 207,
     "categories": 8,
     "arcs": 17,
@@ -11,18 +11,18 @@
     "convictions": 57,
     "lawsuits": 37,
     "regulations": 44,
-    "breaches": 15,
-    "outages": 12,
-    "banWaves": 11,
-    "policyChanges": 28,
+    "breaches": 17,
+    "outages": 16,
+    "banWaves": 12,
+    "policyChanges": 35,
     "powerMods": 13,
     "quotes": 23,
-    "amas": 18,
+    "amas": 21,
     "researchPapers": 49,
     "glossaryTerms": 151,
     "people": 116,
     "milestones": 120,
-    "sources": 3615
+    "sources": 3764
   },
   "issuesByYear": [
     {
@@ -95,7 +95,7 @@
     },
     {
       "year": 2026,
-      "count": 37
+      "count": 39
     }
   ],
   "bansByYear": [
